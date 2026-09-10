@@ -10,8 +10,28 @@
 # a peça final leve. O bruto fica no disco e no backup, fora do Git.
 # ---------------------------------------------------------------------------
 
-# Mídia bruta das provas — a maior parte do peso do projeto
-midia/
+# Mídia bruta das provas — a maior parte do peso do projeto.
+#
+# Exceção: as fotos que as fichas de evento apontam na chave "foto" entram no
+# repo, senão `python3 -m yuri.build` não roda num clone limpo. São ~22 MB
+# contra os 2,2 GB do acervo. Ao criar uma prova nova, libere aqui a foto que
+# a ficha usa — `git add -f midia/<slug>/<foto>.jpg` também resolve.
+midia/**
+!midia/*/
+
+!midia/2026-08-07-meeting-sp/IMG_0250.jpg
+!midia/2026-08-07-meeting-sp/IMG_5911.jpg
+!midia/2026-08-07-meeting-sp/IMG_5912.jpg
+!midia/2026-08-07-meeting-sp/acao_t71.4.jpg
+!midia/2026-08-07-meeting-sp/acao_t72.0.jpg
+!midia/2026-08-07-meeting-sp/acao_t72.6.jpg
+!midia/2026-08-07-meeting-sp/acao_t73.2.jpg
+!midia/2026-08-13-loterias-caixa-internacional/IMG_6076.jpg
+!midia/2026-08-13-loterias-caixa-internacional/IMG_6077.jpg
+!midia/2026-08-13-loterias-caixa-internacional/IMG_6078.jpg
+!midia/2026-08-13-loterias-caixa-internacional/heroi_yuri.jpg
+!midia/2026-cali-convocacao/IMG_6077.jpg
+!midia/2026-cali-convocacao/heroi_yuri.jpg
 
 # Vídeo em qualquer lugar: reels, clipes e gravações de tela
 *.mp4
