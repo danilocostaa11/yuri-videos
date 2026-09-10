@@ -319,15 +319,25 @@ def reel(ev, saida, tmp):
         seg = os.path.join(tmp, f"s{i:02d}.mp4")
         dur = c["dur"]
         if c["fonte"] == "video":
+            # A cena pode trazer o próprio arquivo — é o que permite montar um
+            # mosaico de depoimentos, cada um gravado por uma pessoa. Sem
+            # "arquivo", cai no footage único da ficha, como sempre foi.
+            fonte_video = (os.path.join(ev["_raiz"], c["arquivo"])
+                           if c.get("arquivo") else footage)
+            if not fonte_video:
+                raise ValueError(
+                    f'cena {i}: fonte "video" sem arquivo. Defina "arquivo" na '
+                    f'cena ou "footage" no bloco reel da ficha.')
             ov = os.path.join(tmp, f"ov{i:02d}.png")
             _overlay_reel(ev, c).save(ov)
             subprocess.run([
-                "ffmpeg", "-v", "error", "-y", "-ss", str(c["t"]), "-i", footage, "-i", ov,
+                "ffmpeg", "-v", "error", "-y", "-ss", str(c.get("t", 0)), "-i", fonte_video, "-i", ov,
                 "-t", str(dur), "-filter_complex",
                 "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,"
                 f"crop=1080:1920,fps={FPS}[v];[v][1:v]overlay=0:0",
                 "-an", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(FPS), seg], check=True)
-            print(f"  ✓ cena {i} — filmagem t={c['t']}s ({dur}s)")
+            rotulo = os.path.basename(fonte_video) if c.get("arquivo") else "filmagem"
+            print(f"  ✓ cena {i} — {rotulo} t={c.get('t', 0)}s ({dur}s)")
         else:
             png = os.path.join(tmp, f"c{i:02d}.png")
             _cartela_reel(ev, c).convert("RGB").save(png)
