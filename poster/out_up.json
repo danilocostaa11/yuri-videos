@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-06-15T09:04:57.986226Z",
+  "error": "setup failed: cannot import name 'AppSession' from 'inferencesh.types' (/inferencesh/apps/cpu/1ct591schkb724mnyxbg48fpzf/244z75wgj9n8t4cad32gk5stt3/venv/3.11/lib/python3.11/site-packages/inferencesh/types.py)",
+  "id": "18t4syytzxp4k3r85021rm2r18",
+  "output": null,
+  "session_id": null,
+  "status": 11,
+  "status_text": "failed",
+  "updated_at": "2026-06-15T09:04:58.002425Z"
+}

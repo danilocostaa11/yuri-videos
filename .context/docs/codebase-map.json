@@ -1,0 +1,393 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-07-23T06:46:13.775Z",
+  "stack": {
+    "primaryLanguage": "python",
+    "languages": [
+      "python"
+    ],
+    "frameworks": [],
+    "buildTools": [],
+    "testFrameworks": [],
+    "packageManager": null,
+    "isMonorepo": false,
+    "hasDocker": false,
+    "hasCI": false
+  },
+  "structure": {
+    "totalFiles": 77,
+    "rootPath": ".",
+    "topDirectories": [
+      {
+        "name": "carrossel",
+        "fileCount": 12,
+        "description": "Module directory"
+      },
+      {
+        "name": "clips",
+        "fileCount": 4,
+        "description": "Clip definitions"
+      },
+      {
+        "name": "frames",
+        "fileCount": 32,
+        "description": "Frame definitions"
+      },
+      {
+        "name": "gif",
+        "fileCount": 1,
+        "description": "Module directory"
+      },
+      {
+        "name": "poster",
+        "fileCount": 16,
+        "description": "Module directory"
+      },
+      {
+        "name": "reels",
+        "fileCount": 5,
+        "description": "Reel definitions"
+      }
+    ],
+    "languageDistribution": [
+      {
+        "extension": ".jpg",
+        "count": 50
+      },
+      {
+        "extension": ".mp4",
+        "count": 9
+      },
+      {
+        "extension": ".png",
+        "count": 8
+      },
+      {
+        "extension": ".json",
+        "count": 5
+      },
+      {
+        "extension": ".py",
+        "count": 4
+      },
+      {
+        "extension": ".gif",
+        "count": 1
+      }
+    ]
+  },
+  "architecture": {
+    "layers": [],
+    "patterns": [],
+    "entryPoints": [],
+    "mainEntryPoints": [],
+    "moduleExports": []
+  },
+  "symbols": {
+    "classes": [],
+    "interfaces": [],
+    "functions": [
+      {
+        "name": "cta_overlay",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 46,
+        "exported": true
+      },
+      {
+        "name": "ctext",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 18,
+        "exported": true
+      },
+      {
+        "name": "f",
+        "kind": "function",
+        "file": "_make_4x5.py",
+        "line": 10,
+        "exported": true
+      },
+      {
+        "name": "f",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 15,
+        "exported": true
+      },
+      {
+        "name": "f",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 22,
+        "exported": true
+      },
+      {
+        "name": "font",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 14,
+        "exported": true
+      },
+      {
+        "name": "intro_overlay",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 56,
+        "exported": true
+      },
+      {
+        "name": "main_overlay",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 32,
+        "exported": true
+      },
+      {
+        "name": "pill",
+        "kind": "function",
+        "file": "_make_overlays.py",
+        "line": 23,
+        "exported": true
+      },
+      {
+        "name": "pill",
+        "kind": "function",
+        "file": "_make_4x5.py",
+        "line": 14,
+        "exported": true
+      },
+      {
+        "name": "radial",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 17,
+        "exported": true
+      },
+      {
+        "name": "radial",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 25,
+        "exported": true
+      },
+      {
+        "name": "streak",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 36,
+        "exported": true
+      },
+      {
+        "name": "streak",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 49,
+        "exported": true
+      },
+      {
+        "name": "sunburst",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 27,
+        "exported": true
+      },
+      {
+        "name": "sunburst",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 36,
+        "exported": true
+      },
+      {
+        "name": "text_grad",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 46,
+        "exported": true
+      },
+      {
+        "name": "text_grad",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 65,
+        "exported": true
+      },
+      {
+        "name": "tint",
+        "kind": "function",
+        "file": "poster/make_poster_story.py",
+        "line": 41,
+        "exported": true
+      },
+      {
+        "name": "tint",
+        "kind": "function",
+        "file": "poster/make_poster.py",
+        "line": 56,
+        "exported": true
+      }
+    ],
+    "types": [],
+    "enums": []
+  },
+  "publicAPI": [
+    {
+      "name": "cta_overlay",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 46,
+      "exported": true
+    },
+    {
+      "name": "ctext",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 18,
+      "exported": true
+    },
+    {
+      "name": "f",
+      "kind": "function",
+      "file": "_make_4x5.py",
+      "line": 10,
+      "exported": true
+    },
+    {
+      "name": "f",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 15,
+      "exported": true
+    },
+    {
+      "name": "f",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 22,
+      "exported": true
+    },
+    {
+      "name": "font",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 14,
+      "exported": true
+    },
+    {
+      "name": "intro_overlay",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 56,
+      "exported": true
+    },
+    {
+      "name": "main_overlay",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 32,
+      "exported": true
+    },
+    {
+      "name": "pill",
+      "kind": "function",
+      "file": "_make_overlays.py",
+      "line": 23,
+      "exported": true
+    },
+    {
+      "name": "pill",
+      "kind": "function",
+      "file": "_make_4x5.py",
+      "line": 14,
+      "exported": true
+    },
+    {
+      "name": "radial",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 17,
+      "exported": true
+    },
+    {
+      "name": "radial",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 25,
+      "exported": true
+    },
+    {
+      "name": "streak",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 36,
+      "exported": true
+    },
+    {
+      "name": "streak",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 49,
+      "exported": true
+    },
+    {
+      "name": "sunburst",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 27,
+      "exported": true
+    },
+    {
+      "name": "sunburst",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 36,
+      "exported": true
+    },
+    {
+      "name": "text_grad",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 46,
+      "exported": true
+    },
+    {
+      "name": "text_grad",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 65,
+      "exported": true
+    },
+    {
+      "name": "tint",
+      "kind": "function",
+      "file": "poster/make_poster_story.py",
+      "line": 41,
+      "exported": true
+    },
+    {
+      "name": "tint",
+      "kind": "function",
+      "file": "poster/make_poster.py",
+      "line": 56,
+      "exported": true
+    }
+  ],
+  "dependencies": {
+    "mostImported": []
+  },
+  "stats": {
+    "totalSymbols": 20,
+    "exportedSymbols": 20,
+    "analysisTimeMs": 44
+  },
+  "keyFiles": [],
+  "navigation": {
+    "tests": "src/**/*.test.ts",
+    "config": [],
+    "types": [],
+    "mainLogic": [
+      "src"
+    ]
+  }
+}

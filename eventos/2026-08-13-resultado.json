@@ -1,0 +1,259 @@
+{
+  "slug": "2026-08-13-resultado",
+  "evento": "CIRCUITO LOTERIAS CAIXA · FASE INTERNACIONAL",
+  "local": "ESTÁDIO DO IBIRAPUERA · SÃO PAULO · 13.08.2026",
+  "data": "2026-08-13",
+  "src": "midia/2026-08-13-loterias-caixa-internacional",
+  "fonte_dados": "RESULTADO OFICIAL. (1) 100m T72: app 'Resultados Oficiais — Fase Internacional de Atletismo Circuito Loterias Caixa 2026', print de 13/08/2026 às 12:22 — Posição 1º, Tempo 00:14.75, Vento 0.7, Clube JR-SP, Classe T72, Índice Técnico 105.152%; o campo 'Recorde' veio VAZIO (não houve recorde nesta prova) e o quadro 'Recorde Brasileiro da Prova' informa 00:14.37, de 01/12/2025, do próprio Yuri, em São Paulo. (2) 400m T72: placar oficial LYNX na transmissão, foto IMG_6114.jpg de 13/08/2026 às 16:25 — '400M · MASCULINO · SERIE 7 · PETRA · 16:22', 1º YURI COSTA · JR-SP · T72 · 1:02.83; 2º ANDRE CRUZ · URECE · 1:14.01 (diferença 11.18s). A marca anterior de Yuri nos 400m, 1:04.37, vem dos Resultados Oficiais do Meeting de 07/08/2026 (diferença 1.54s). DESCARTADOS de propósito: o 'Vento: -1.2' do placar (vento não é registrado oficialmente em provas de 400m) e o 'Time: 1:02.77' do canto do LYNX (relógio de sistema, não é o tempo oficial). (3) HOMOLOGAÇÃO CONFIRMADA em 14/08/2026: o app oficial 'Recordes Brasileiros' (aba Masculino, 400 Metros) lista YURI EDUARDO CABRAL DONADELLI DA CO. · Classe T72 · Tempo 01:02.83 · Data do Recorde 13/08/2026 · Cidade SÃO PAULO. É a mesma fonte que sustenta o 14.37 dos 100m. Portanto 1:02.83 É recorde brasileiro vigente da prova e as peças podem dizê-lo.",
+  "nota_dados": "RECORDE BRASILEIRO DOS 400m CONFIRMADO — app oficial de Recordes Brasileiros, print de 14/08/2026, Data do Recorde 13/08/2026. A restrição anterior (proibido escrever 'recorde' nos 400m) VALEU enquanto só existia o placar LYNX, que não tem campo de homologação; caiu com a fonte oficial. O recorde anterior da prova, 1:04.37 de 07/08/2026, era do próprio Yuri. Nos 100m segue valendo: 14.75 NÃO foi recorde (campo 'Recorde' vazio no app de resultados) e o recorde da prova continua sendo 14.37, de 01/12/2025.",
+  "nota_midia": "Fotos do próprio dia (13/08/2026, 10:50 e 10:57), feitas da arquibancada pelo Danilo. Yuri é identificado pelo frame runner VERDE (convenção do projeto) e camiseta vermelha. IMG_6076/6077/6078 são 2268x4032 = 9:16 exato: entram inteiras no Story sem decisão de crop. heroi_*.jpg são recortes 9:16 fechados no Yuri, feitos nesta sessão, para quando o plano precisar do atleta maior no quadro. IMG_6081/6082/6083 eram .heic e NÃO abrem no PIL desta máquina (pillow_heif ausente) — já convertidos para .jpg com sips, orientação conferida (2268x4032, não deitadas). IMG_6084-6097 são capturas da transmissão (2868x1320, com pillarbox): resolução insuficiente para fundo full-bleed e o recorte central deixaria o Yuri fora do quadro em IMG_6097 — por isso heroi_chegada.jpg foi recortado à mão. CORREÇÃO (feita nesta sessão, após amostragem densa): IMG_6075.MOV É a filmagem dos 100m T72. Amostragem esparsa levou à conclusão errada de que era só ambiência — a armadilha já registrada no CLAUDE.md, repetida com este mesmo arquivo. Conteúdo verificado quadro a quadro em resolução plena (2160x3840): atletas na linha até t≈9.4s, largada t≈9.5s, pelotão junto t≈10.5-13.0s, o frame runner VERDE se descolando e o vão abrindo t≈13.0-16.5s, vantagem consolidada a partir de t≈16s. Peito 212 no frame verde, o mesmo número legível em IMG_6084.jpg. O que o vídeo NÃO prova, e nenhuma cartela afirma: o instante do cruzamento da linha — a câmera panoramiza da arquibancada e não há pórtico no quadro. Essa imagem é a da transmissão (IMG_6097.PNG / heroi_chegada.jpg). IMG_6073.MOV e IMG_6074.MOV são panorâmicas com a pista quase vazia: ficaram fora.",
+  "atleta": {
+    "nome": "YURI COSTA",
+    "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
+    "handle": "@yuri_caball",
+    "nascimento": "2007-06-25",
+    "categoria": "Sub20",
+    "clube": "JR-SP",
+    "classe": "CATEGORIA T72  ·  FRAME RUNNING"
+  },
+  "provas": [
+    {
+      "prova": "100 METROS · T72",
+      "curto": "100m",
+      "tempo": "14.75",
+      "posicao": "1º LUGAR",
+      "selo": "VENTO +0.7",
+      "selo_curto": "VENTO +0.7"
+    },
+    {
+      "prova": "400 METROS · T72",
+      "curto": "400m",
+      "tempo": "1:02.83",
+      "posicao": "1º LUGAR",
+      "selo": "RECORDE BRASILEIRO",
+      "selo_curto": "REC. BRASILEIRO"
+    }
+  ],
+  "pecas": {
+    "carrossel": [
+      {
+        "nome": "capa",
+        "tipo": "manchete",
+        "foto": "heroi_yuri.jpg",
+        "corte": 0.06,
+        "escurecer": 0.34,
+        "kicker": "13.08.2026  ·  IBIRAPUERA",
+        "l1": "DOIS OUROS E UM",
+        "l2": "recorde",
+        "sub": "100m · 14.75      400m · 1:02.83",
+        "veu_topo": 188,
+        "veu_inicio": 0.0,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      },
+      {
+        "nome": "100m",
+        "tipo": "numero",
+        "prova": "100 METROS  ·  T72",
+        "tempo": "14.75",
+        "posicao": "1º LUGAR",
+        "selo": "A PRIMEIRA DAS DUAS",
+        "nota": "vento +0.7 m/s  ·  conforme resultados oficiais",
+        "rodape": "o recorde brasileiro da prova — 14.37 — também é dele"
+      },
+      {
+        "nome": "400m",
+        "tipo": "numero",
+        "prova": "400 METROS  ·  T72",
+        "tempo": "1:02.83",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE BRASILEIRO",
+        "nota": "conforme o app oficial de Recordes Brasileiros",
+        "rodape": "o recorde anterior da prova, 1:04.37 de 07.08.2026, também era dele"
+      },
+      {
+        "nome": "evolucao",
+        "tipo": "frase",
+        "foto": "IMG_6076.jpg",
+        "corte": {
+          "4x5": 0.5,
+          "9x16": 0.5
+        },
+        "escurecer": 0.36,
+        "linhas": [
+          "SEIS DIAS",
+          "E 1s54",
+          "A MENOS"
+        ],
+        "sub": "400m T72 — de 1:04.37 (07.08) para 1:02.83 (13.08), novo recorde brasileiro",
+        "veu_topo": 178,
+        "veu_inicio": 0.05,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      },
+      {
+        "nome": "dobradinha",
+        "tipo": "resumo",
+        "l1": "DOIS OUROS",
+        "l2": "COM 5h25 DE INTERVALO",
+        "ficha": "YURI COSTA · 19 ANOS · SUB20",
+        "ficha2": "Classe T72 · Frame Running · Clube JR-SP"
+      },
+      {
+        "nome": "petra",
+        "tipo": "frase",
+        "foto": "IMG_6078.jpg",
+        "corte": {
+          "4x5": 0.5,
+          "9x16": 0.5
+        },
+        "escurecer": 0.4,
+        "linhas": [
+          "ISTO É",
+          "FRAME",
+          "RUNNING."
+        ],
+        "sub": "No Brasil, a gente chama de Petra.  ·  Classe T72",
+        "veu_topo": 180,
+        "veu_inicio": 0.08,
+        "veu_potencia": 1.7,
+        "veu_forca": 250
+      },
+      {
+        "nome": "cta",
+        "tipo": "cta",
+        "l1": "ORGULHO!",
+        "sub": "Acompanhe a temporada do Yuri"
+      }
+    ],
+    "posters": [
+      {
+        "nome": "01_400m",
+        "estilo": "numero",
+        "formatos": [
+          "9x16",
+          "4x5"
+        ],
+        "foto": "IMG_6077.jpg",
+        "corte": {
+          "4x5": 0.5,
+          "9x16": 0.5
+        },
+        "escurecer": 0.48,
+        "prova": "400 METROS · T72",
+        "tempo": "1:02.83",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE BRASILEIRO"
+      },
+      {
+        "nome": "02_100m",
+        "estilo": "numero",
+        "formatos": [
+          "9x16",
+          "4x5"
+        ],
+        "foto": "IMG_6076.jpg",
+        "corte": {
+          "4x5": 0.5,
+          "9x16": 0.5
+        },
+        "escurecer": 0.48,
+        "prova": "100 METROS · T72",
+        "tempo": "14.75",
+        "posicao": "1º LUGAR",
+        "selo": "A PRIMEIRA DAS DUAS"
+      },
+      {
+        "nome": "03_dois_ouros",
+        "estilo": "manchete",
+        "formatos": [
+          "9x16",
+          "4x5"
+        ],
+        "foto": "IMG_6078.jpg",
+        "corte": {
+          "4x5": 0.5,
+          "9x16": 0.5
+        },
+        "escurecer": 0.42,
+        "kicker": "13.08.2026  ·  IBIRAPUERA",
+        "l1": "DOIS OUROS E UM",
+        "l2": "recorde",
+        "sub": "100m · 14.75      400m · 1:02.83",
+        "veu_topo": 188,
+        "veu_inicio": 0.0,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      }
+    ],
+    "reel": {
+      "nome": "REEL_dois_ouros",
+      "footage": "midia/2026-08-13-loterias-caixa-internacional/_reel/base_100m.mp4",
+      "crossfade": 0.35,
+      "audio": {
+        "t": 0,
+        "volume": 0.85
+      },
+      "cenas": [
+        {
+          "fonte": "video",
+          "t": 6.5,
+          "dur": 3.5,
+          "kicker": "13.08.2026 · IBIRAPUERA",
+          "l1": "DOIS OUROS E UM",
+          "l2": "recorde"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "numero",
+          "dur": 3.2,
+          "prova": "100 METROS · T72",
+          "tempo": "14.75",
+          "posicao": "1º LUGAR",
+          "selo": "A PRIMEIRA DAS DUAS",
+          "nota": "vento +0.7 · conforme resultados oficiais"
+        },
+        {
+          "fonte": "video",
+          "t": 1.0,
+          "dur": 2.8,
+          "l1": "E TINHA A SEGUNDA"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "numero",
+          "dur": 3.2,
+          "prova": "400 METROS · T72",
+          "tempo": "1:02.83",
+          "posicao": "1º LUGAR",
+          "selo": "RECORDE BRASILEIRO",
+          "nota": "conforme o app oficial de Recordes Brasileiros"
+        },
+        {
+          "fonte": "video",
+          "t": 13.5,
+          "dur": 2.6,
+          "l1": "DEZENOVE ANOS"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "resumo",
+          "dur": 3.2,
+          "l1": "DOIS OUROS",
+          "l2": "COM 5h25 DE INTERVALO",
+          "ficha": "YURI COSTA · 19 ANOS · SUB20",
+          "ficha2": "Classe T72 · Frame Running · Clube JR-SP"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "cta",
+          "dur": 3.0,
+          "l1": "ORGULHO!",
+          "sub": "Acompanhe a temporada do Yuri"
+        }
+      ],
+      "nota": "footage = base_100m.mp4, montada nesta sessão de IMG_6075.MOV (4K120, 2160x3840). Recorte 1080x1920 PIXEL A PIXEL (crop=1080:1920:540:1040) — dobra o tamanho do atleta sem reescalar nada. Linha do tempo da base: 0-4.5s largada e pelotão junto (1x) · 4.5-11.5s O VÃO ABRINDO EM SLOW MOTION 0.5x (3.5s reais de 120fps) · 11.5-18s Yuri sozinho em plano fechado (1x). Áudio: ambiente da própria gravação, faixa 1:a:0 (o iPhone grava uma 2ª faixa espacial que o ffmpeg não decodifica). Imagens são dos 100m; nenhuma cartela descreve a filmagem como sendo os 400m, e nenhuma afirma o instante do cruzamento da linha — isso o vídeo não prova."
+    }
+  },
+  "bruto": "midia/2026-08-13-loterias-caixa-internacional"
+}

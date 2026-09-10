@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>A conversa com o Yuri — três mudanças no perfil</title>
+<style>
+  @font-face {
+    font-family: "DIN Cond";
+    src: url("file:///System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf") format("truetype");
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: "Yuri Bold";
+    src: url("../assets/fonts/yuri_bold.ttf") format("truetype");
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: "Yuri Reg";
+    src: url("../assets/fonts/yuri_reg.ttf") format("truetype");
+    font-weight: 400;
+  }
+
+  :root {
+    --gold: #FFCD04;
+    --gold2: #FFDF50;
+    --ink: #080C14;
+    --ink2: #111823;
+    --ink3: #1A2330;
+    --gray: #CDD2DA;
+    --dim: #8E97A4;
+    --green: #00A859;
+    --red: #E24A4A;
+    --white: #FFFFFF;
+  }
+
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Yuri Reg", "Helvetica Neue", Arial, sans-serif;
+    background: #2a2f38;
+    color: var(--white);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: var(--ink);
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    page-break-inside: avoid;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  @media screen {
+    body { padding: 28px 0 60px; }
+    .page {
+      margin: 0 auto 28px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.45);
+    }
+  }
+  @media print {
+    body { background: none; padding: 0; }
+    .page { margin: 0; box-shadow: none; }
+  }
+
+  .din { font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif; font-weight: 700; }
+  .bold { font-family: "Yuri Bold", Arial, sans-serif; font-weight: 700; }
+
+  /* ---------- COVER ---------- */
+  .cover { background: #000; }
+  .cover img.bg {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: 70% 12%;
+  }
+  .cover .veil {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(8,12,20,.18) 0%, rgba(8,12,20,.08) 28%, rgba(8,12,20,.35) 52%, rgba(8,12,20,.92) 78%, #080C14 100%),
+      linear-gradient(90deg, rgba(8,12,20,.25) 0%, transparent 40%);
+  }
+  .cover .topbar {
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 11mm;
+    background: var(--gold);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14mm;
+    color: var(--ink);
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 8pt;
+    letter-spacing: .18em;
+    z-index: 3;
+  }
+  .cover .txt {
+    position: absolute; left: 14mm; right: 14mm; bottom: 16mm; z-index: 3;
+  }
+  .kicker {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 8.5pt;
+    letter-spacing: .28em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .cover h1 {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 42pt;
+    line-height: .92;
+    letter-spacing: -.02em;
+    margin: 4mm 0 4mm;
+    text-transform: uppercase;
+  }
+  .cover .lede {
+    font-size: 11pt;
+    line-height: 1.45;
+    color: var(--gray);
+    max-width: 168mm;
+  }
+  .cover .lede b { color: #fff; }
+  .chips {
+    display: flex; gap: 3mm; margin-top: 8mm;
+  }
+  .chip {
+    background: var(--ink2);
+    border: 1px solid rgba(255,205,4,.35);
+    padding: 2.4mm 4.2mm;
+    font-size: 8pt;
+    letter-spacing: .06em;
+    color: var(--gold);
+    font-family: "Yuri Bold", Arial, sans-serif;
+  }
+  .chip span { color: var(--dim); font-family: "Yuri Reg", Arial, sans-serif; letter-spacing: 0; margin-right: 1.5mm; }
+
+  /* ---------- INTERIOR CHROME ---------- */
+  .inner { display: flex; flex-direction: column; }
+  .hd {
+    padding: 8mm 14mm 0;
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .hd .brand {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 13pt; letter-spacing: .08em;
+  }
+  .hd .meta {
+    font-size: 7.5pt; letter-spacing: .16em; color: var(--dim);
+    font-family: "Yuri Bold", Arial, sans-serif;
+  }
+  .rule {
+    height: 1px;
+    background: linear-gradient(90deg, var(--gold), rgba(255,205,4,.15));
+    margin: 3mm 14mm 0;
+  }
+  .body { padding: 7mm 14mm 0; flex: 1; }
+  .ft {
+    position: absolute; left: 14mm; right: 14mm; bottom: 8mm;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 7.5pt; color: var(--dim); letter-spacing: .08em;
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding-top: 3.2mm;
+  }
+  .ft .pg {
+    color: var(--gold);
+    font-family: "Yuri Bold", Arial, sans-serif;
+    letter-spacing: .12em;
+  }
+
+  h2 {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 22pt;
+    line-height: 1.05;
+    letter-spacing: -.01em;
+    text-transform: uppercase;
+    margin-bottom: 1.5mm;
+  }
+  h3 {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 8pt;
+    letter-spacing: .2em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin: 6mm 0 3mm;
+  }
+  .sec-kicker {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 7.5pt;
+    letter-spacing: .22em;
+    color: var(--gold);
+    margin-bottom: 1.5mm;
+  }
+  p.lead {
+    font-size: 10.5pt;
+    line-height: 1.5;
+    color: var(--gray);
+    margin-bottom: 5mm;
+  }
+  p.lead b { color: #fff; }
+  p.body {
+    font-size: 10pt;
+    line-height: 1.5;
+    color: var(--gray);
+  }
+  p.body b { color: #fff; }
+
+  /* cards */
+  .trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.5mm; }
+  .card {
+    background: var(--ink2);
+    padding: 5mm 4.5mm 4.5mm;
+    border-top: 3px solid var(--gold);
+    min-height: 52mm;
+  }
+  .card.urgent { border-top-color: var(--gold); }
+  .card.cost { border-top-color: #C45C12; }
+  .card.free { border-top-color: var(--green); }
+  .card .n {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 18pt; color: var(--gold); line-height: 1;
+  }
+  .card .tag {
+    font-size: 7pt; letter-spacing: .16em;
+    font-family: "Yuri Bold", Arial, sans-serif;
+    margin: 1.5mm 0 3mm;
+  }
+  .card.urgent .tag { color: var(--gold); }
+  .card.cost .tag { color: #E8944A; }
+  .card.free .tag { color: var(--green); }
+  .card h4 {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 10pt; margin-bottom: 3mm;
+  }
+  .swap {
+    font-size: 8.5pt; line-height: 1.45; color: var(--dim);
+  }
+  .swap .from { color: var(--gray); text-decoration: line-through; text-decoration-color: rgba(226,74,74,.6); }
+  .swap .to { color: #fff; font-family: "Yuri Bold", Arial, sans-serif; display: block; margin-top: 1.2mm; }
+
+  .prio {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.5mm;
+    margin: 5mm 0 0;
+  }
+  .prio div {
+    background: var(--ink3);
+    padding: 3mm 4mm;
+    font-size: 8.5pt; line-height: 1.4; color: var(--gray);
+  }
+  .prio b { color: #fff; display: block; margin-bottom: .6mm; font-size: 8pt; letter-spacing: .08em; }
+
+  .test {
+    margin-top: 6mm;
+    background: var(--ink2);
+    border-left: 4px solid var(--gold);
+    padding: 5mm 6mm;
+  }
+  .test .label {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 7.5pt; letter-spacing: .2em; color: var(--gold);
+    margin-bottom: 2mm;
+  }
+  .test p { font-size: 11pt; line-height: 1.45; color: #fff; }
+  .test .note { font-size: 9pt; color: var(--dim); margin-top: 2.5mm; }
+
+  /* unicode */
+  .vs {
+    display: grid; grid-template-columns: 1fr 12mm 1fr; gap: 0;
+    margin: 4mm 0 5mm;
+    align-items: stretch;
+  }
+  .vs .box {
+    background: var(--ink2);
+    padding: 5mm 5mm 4.5mm;
+  }
+  .vs .box.bad { border-top: 3px solid var(--red); }
+  .vs .box.good { border-top: 3px solid var(--green); }
+  .vs .lab {
+    font-size: 7pt; letter-spacing: .18em; color: var(--dim);
+    font-family: "Yuri Bold", Arial, sans-serif;
+    margin-bottom: 2mm;
+  }
+  .vs img { height: 14mm; width: auto; display: block; margin: 1mm 0 2mm; }
+  .vs .code {
+    font-family: "Yuri Reg", Menlo, monospace;
+    font-size: 7.5pt; color: var(--dim); line-height: 1.55;
+  }
+  .vs .mid {
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 14pt;
+    font-family: "Yuri Bold", Arial, sans-serif;
+  }
+  .punch {
+    font-size: 12.5pt; line-height: 1.35; color: #fff;
+    font-family: "Yuri Bold", Arial, sans-serif;
+    margin: 0 0 5mm;
+  }
+  .punch span { color: var(--gold); }
+
+  .people { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .person {
+    background: var(--ink2);
+    padding: 3.2mm 4mm;
+    font-size: 9pt; line-height: 1.4; color: var(--gray);
+    border-left: 3px solid var(--gold);
+  }
+  .person b { color: #fff; }
+
+  .comp {
+    margin-top: 5mm;
+    font-size: 9.5pt; line-height: 1.5; color: var(--gray);
+  }
+  .comp b { color: #fff; }
+
+  .keep {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm;
+    margin-top: 3mm;
+  }
+  .keep div {
+    background: var(--ink2);
+    padding: 4mm;
+    text-align: center;
+  }
+  .keep .t {
+    color: var(--gold);
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 8.5pt; letter-spacing: .06em;
+    margin-bottom: 1.5mm;
+  }
+  .keep p { font-size: 8pt; color: var(--dim); line-height: 1.4; }
+
+  /* two cols */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .col {
+    background: var(--ink2);
+    padding: 5mm 5mm 4.5mm;
+  }
+  .col.yes { border-top: 3px solid var(--green); }
+  .col.no { border-top: 3px solid var(--red); }
+  .col h4 {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 8pt; letter-spacing: .16em;
+    margin-bottom: 3.5mm;
+  }
+  .col.yes h4 { color: var(--green); }
+  .col.no h4 { color: #F07A7A; }
+  .col ul { list-style: none; }
+  .col li {
+    font-size: 8.8pt; line-height: 1.45; color: var(--gray);
+    padding: 0 0 3mm 4mm;
+    position: relative;
+  }
+  .col li:last-child { padding-bottom: 0; }
+  .col li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 0;
+    color: var(--gold);
+  }
+  .col li b { color: #fff; }
+
+  .verdict {
+    margin-top: 5mm;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 4.5mm 6mm;
+  }
+  .verdict .k {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 7.5pt; letter-spacing: .2em;
+    margin-bottom: 1.2mm;
+  }
+  .verdict p {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 12pt; line-height: 1.35;
+  }
+
+  .steps { counter-reset: step; }
+  .steps li {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 9mm 1fr;
+    gap: 3.5mm;
+    align-items: start;
+    margin-bottom: 3.2mm;
+    font-size: 9.5pt; line-height: 1.4; color: var(--gray);
+  }
+  .steps li b { color: #fff; }
+  .steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 14pt;
+    color: var(--ink);
+    background: var(--gold);
+    width: 8mm; height: 8mm;
+    display: flex; align-items: center; justify-content: center;
+    line-height: 1;
+  }
+  .warn {
+    margin-top: 2mm;
+    border: 1px solid rgba(255,205,4,.45);
+    padding: 3.5mm 4.5mm;
+    font-size: 9pt; line-height: 1.45; color: var(--gray);
+  }
+  .warn b { color: var(--gold); }
+
+  /* handles */
+  .rows { display: flex; flex-direction: column; gap: 2mm; }
+  .row {
+    display: grid;
+    grid-template-columns: 58mm 22mm 1fr;
+    gap: 3mm;
+    align-items: center;
+    background: var(--ink2);
+    padding: 2.8mm 4mm;
+    font-size: 9pt;
+  }
+  .row.rec {
+    background: #1A2814;
+    border-left: 3px solid var(--green);
+  }
+  .row .h {
+    font-family: "Yuri Bold", Arial, sans-serif;
+    font-size: 10pt;
+  }
+  .row .st { font-size: 8pt; letter-spacing: .08em; font-family: "Yuri Bold", Arial, sans-serif; }
+  .row .ok { color: var(--green); }
+  .row .ko { color: var(--red); }
+  .row .c { color: var(--dim); font-size: 8.5pt; line-height: 1.3; }
+  .rec-banner {
+    margin: 4mm 0 0;
+    background: var(--ink2);
+    padding: 4mm 5mm;
+    border-left: 4px solid var(--gold);
+  }
+  .rec-banner .big {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 22pt; color: var(--gold); line-height: 1;
+    margin: 1mm 0 2mm;
+  }
+  .rec-banner p { font-size: 9.5pt; color: var(--gray); line-height: 1.4; }
+  .note-box {
+    margin-top: 4mm;
+    font-size: 9pt; line-height: 1.45; color: var(--dim);
+    background: var(--ink3);
+    padding: 3.5mm 4.5mm;
+  }
+  .note-box b { color: #fff; }
+
+  /* bio */
+  .bio-grid { display: grid; grid-template-columns: 78mm 1fr; gap: 5mm; align-items: start; }
+  .phone {
+    background: var(--ink2);
+    border: 1px solid rgba(255,205,4,.25);
+    padding: 5mm 5mm 4.5mm;
+  }
+  .phone .count {
+    font-size: 7.5pt; letter-spacing: .14em; color: var(--gold);
+    font-family: "Yuri Bold", Arial, sans-serif;
+    margin-bottom: 3mm;
+  }
+  .phone pre {
+    font-family: "Yuri Reg", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    color: #fff;
+    white-space: pre-wrap;
+  }
+  .whys { display: flex; flex-direction: column; gap: 2.6mm; }
+  .why {
+    background: var(--ink2);
+    padding: 3mm 4mm;
+    display: grid;
+    grid-template-columns: 7mm 1fr;
+    gap: 2mm;
+  }
+  .why .num {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 14pt; color: var(--gold); line-height: 1;
+  }
+  .why p { font-size: 8.8pt; line-height: 1.4; color: var(--gray); }
+  .why b { color: #fff; }
+  .shelf {
+    margin-top: 4mm;
+    font-size: 9pt; line-height: 1.45; color: var(--dim);
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding-top: 3.5mm;
+  }
+  .shelf b { color: var(--gold); }
+
+  /* quote */
+  .script {
+    background: var(--ink2);
+    padding: 7mm 8mm 6mm;
+    position: relative;
+  }
+  .script .qmark {
+    font-family: "DIN Cond", "Yuri Bold", Impact, sans-serif;
+    font-size: 48pt; color: var(--gold); line-height: .6;
+    position: absolute; top: 4mm; left: 5mm; opacity: .85;
+  }
+  .script p {
+    font-size: 11pt; line-height: 1.5; color: #fff;
+    padding-left: 2mm;
+  }
+  .script p + p { margin-top: 3.5mm; }
+
+  .close {
+    display: grid; grid-template-columns: 62mm 1fr; gap: 5mm;
+    margin-top: 6mm; align-items: stretch;
+  }
+  .close img {
+    width: 100%; height: 58mm; object-fit: cover; object-position: 78% 82%;
+  }
+  .close .copy {
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .close h3 { margin-top: 0; }
+  .close p {
+    font-size: 12pt; line-height: 1.4; color: #fff;
+    font-family: "Yuri Bold", Arial, sans-serif;
+  }
+  .close .sub {
+    font-family: "Yuri Reg", Arial, sans-serif;
+    font-size: 10pt; color: var(--gray); margin-top: 3mm; line-height: 1.45;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== 1 CAPA ===================== -->
+<section class="page cover">
+  <img class="bg" src="_pdf/capa.jpg" alt="">
+  <div class="veil"></div>
+  <div class="topbar">
+    <span>BRIEFING INTERNO</span>
+    <span>13 AGOSTO 2026</span>
+  </div>
+  <div class="txt">
+    <div class="kicker">Três mudanças no perfil · uma conversa</div>
+    <h1>A conversa<br>com o Yuri</h1>
+    <p class="lede">Trocar o <b>@</b>, o <b>nome de exibição</b> e a <b>bio</b> — feitas de uma vez só.
+    A conta é do Yuri e ele tem 19 anos. Isto é argumento para uma conversa,
+    não decisão tomada por cima dele.</p>
+    <div class="chips">
+      <div class="chip"><span>01</span> NOME DE EXIBIÇÃO</div>
+      <div class="chip"><span>02</span> NOME DE USUÁRIO</div>
+      <div class="chip"><span>03</span> BIO</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2 RELANCE ===================== -->
+<section class="page inner">
+  <div class="hd">
+    <div class="brand">YURI COSTA</div>
+    <div class="meta">A CONVERSA · 13.08.2026</div>
+  </div>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="sec-kicker">De relance</div>
+    <h2>As três mudanças</h2>
+    <p class="lead">Tudo no mesmo dia, nesta ordem. A mudança <b>2 é a urgente</b>.
+    A <b>1 é a que tem custo</b> — vale fazer, mas com os olhos abertos.
+    A <b>3 é de graça</b> e pode ser refeita quando quiser.</p>
+
+    <div class="trio">
+      <div class="card urgent">
+        <div class="n">02</div>
+        <div class="tag">URGENTE · SEM CUSTO</div>
+        <h4>Nome de exibição</h4>
+        <div class="swap">
+          <img src="_pdf/fraktur.png" alt="Yuri em Fraktur" style="height:8.5mm;width:auto;display:block;margin:0 0 1.5mm;opacity:.75">
+          <span class="to">Yuri Costa | Frame Running T72</span>
+        </div>
+      </div>
+      <div class="card cost">
+        <div class="n">01</div>
+        <div class="tag">VALE · TEM CUSTO</div>
+        <h4>Nome de usuário</h4>
+        <div class="swap">
+          <span class="from">@yuri_caball</span>
+          <span class="to">@yuricostat72</span>
+        </div>
+      </div>
+      <div class="card free">
+        <div class="n">03</div>
+        <div class="tag">DE GRAÇA · REVERSÍVEL</div>
+        <h4>Bio</h4>
+        <div class="swap">
+          <span class="from">3 linhas sem conquista nem contato</span>
+          <span class="to">A bio nova — 127 de 150 caracteres</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="prio">
+      <div><b>2 — O PROBLEMA REAL</b>O campo que a busca lê está numa fonte que o Instagram não encontra.</div>
+      <div><b>1 — O QUE TEM PREÇO</b>Marcações antigas quebram. O Instagram não redireciona. Fazer uma vez.</div>
+      <div><b>3 — A PORTA ABERTA</b>Idade, recordes, Cali e um “patrocínio: DM” que hoje não existe.</div>
+    </div>
+
+    <div class="test">
+      <div class="label">O teste de 10 segundos</div>
+      <p>Peça para alguém que não segue o Yuri fazer isto na frente dele:<br>
+      <b>Instagram → busca → digitar “Yuri Costa”.</b></p>
+      <div class="note">O perfil não aparece. Nem digitando “Yuri”. Nem “Yuri frame running”.
+      Só chega quem já sabe o @ de cor. Não é opinião de marketing. É o que acontece agora.</div>
+    </div>
+  </div>
+  <div class="ft">
+    <span>briefing interno · a conta é dele</span>
+    <span class="pg">02 / 06</span>
+  </div>
+</section>
+
+<!-- ===================== 3 NOME DE EXIBIÇÃO ===================== -->
+<section class="page inner">
+  <div class="hd">
+    <div class="brand">YURI COSTA</div>
+    <div class="meta">A CONVERSA · 13.08.2026</div>
+  </div>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="sec-kicker">01 · Nome de exibição</div>
+    <h2>O problema real</h2>
+    <p class="lead">As letras de <b>𝖄𝖚𝖗𝖎</b> não são as letras Y-u-r-i. Parecem, mas são outro conjunto de caracteres — criado para fórmula matemática, não para nome.</p>
+
+    <div class="vs">
+      <div class="box bad">
+        <div class="lab">HOJE · O QUE ESTÁ NO PERFIL</div>
+        <img src="_pdf/fraktur.png" alt="Yuri em Fraktur">
+        <div class="code">
+          𝖄&nbsp;&nbsp;U+1D584&nbsp;&nbsp;Mathematical Bold Fraktur Y<br>
+          𝖚&nbsp;&nbsp;U+1D59A&nbsp;&nbsp;Mathematical Bold Fraktur u<br>
+          𝖗&nbsp;&nbsp;U+1D597&nbsp;&nbsp;Mathematical Bold Fraktur r<br>
+          𝖎&nbsp;&nbsp;U+1D58E&nbsp;&nbsp;Mathematical Bold Fraktur i
+        </div>
+      </div>
+      <div class="mid">→</div>
+      <div class="box good">
+        <div class="lab">O QUE A BUSCA PROCURA</div>
+        <img src="_pdf/latin-yuri.png" alt="Yuri em latino">
+        <div class="code">
+          Y&nbsp;&nbsp;U+0059&nbsp;&nbsp;Latin Capital Letter Y<br>
+          u&nbsp;&nbsp;U+0075&nbsp;&nbsp;Latin Small Letter u<br>
+          r&nbsp;&nbsp;U+0072&nbsp;&nbsp;Latin Small Letter r<br>
+          i&nbsp;&nbsp;U+0069&nbsp;&nbsp;Latin Small Letter i
+        </div>
+      </div>
+    </div>
+
+    <p class="punch">O nome está escrito num alfabeto que <span>só os olhos leem</span>.</p>
+
+    <h3>O que isso custa, em gente</h3>
+    <div class="people">
+      <div class="person"><b>O jornalista</b> que viu “Yuri Costa” na súmula e quer entrevistar</div>
+      <div class="person"><b>O patrocinador</b> que ouviu falar do menino dos dois recordes brasileiros</div>
+      <div class="person"><b>O dirigente ou olheiro</b> conferindo o atleta antes de uma convocação</div>
+      <div class="person"><b>A mãe de uma criança</b> com paralisia cerebral que buscou “frame running Brasil”</div>
+    </div>
+    <div class="person" style="margin-top:3mm"><b>Outros atletas T72</b> que querem seguir e trocar ideia — todos digitam o nome. Nenhum sabe @yuri_caball de cor.</div>
+
+    <p class="comp">Os concorrentes diretos entenderam e fizeram o contrário:
+    João Cunha → <b>JOÃO ATLETA PARALÍMPICO</b> · Fernando Krieger →
+    <b>Fernando Krieger Entusiasta Frame Running</b>.</p>
+  </div>
+  <div class="ft">
+    <span>briefing interno · a conta é dele</span>
+    <span class="pg">03 / 06</span>
+  </div>
+</section>
+
+<!-- ===================== 4 @ + COMO FAZER ===================== -->
+<section class="page inner">
+  <div class="hd">
+    <div class="brand">YURI COSTA</div>
+    <div class="meta">A CONVERSA · 13.08.2026</div>
+  </div>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="sec-kicker">02 · Nome de usuário</div>
+    <h2>Por que vale trocar</h2>
+    <p class="lead">Este é o que <b>tem custo</b>. O argumento honesto, dos dois lados.</p>
+
+    <div class="split">
+      <div class="col yes">
+        <h4>A FAVOR</h4>
+        <ul>
+          <li><b>caball não é o nome dele em lugar nenhum.</b> Vem de Cabral, mas escrito assim não é nem Cabral nem Costa. Na súmula, no CPB, nas artes e no release, ele é Yuri Costa.</li>
+          <li><b>Precisa ser dito em voz alta.</b> “arroba yuri caball, c-a-b-a-l-l” é uma frase ruim. @yuricostat72 se diz uma vez e a pessoa acerta.</li>
+          <li><b>Hoje é o dia mais barato.</b> São 283 seguidores. Aos 5.000 o custo é outro.</li>
+          <li><b>Coerência comercial.</b> Mídia kit, release e proposta dizem “Yuri Costa”. Um @ alinhado fecha o conjunto.</li>
+        </ul>
+      </div>
+      <div class="col no">
+        <h4>CONTRA — O QUE SE PERDE</h4>
+        <ul>
+          <li><b>Marcações antigas quebram.</b> Todo @yuri_caball que outra pessoa escreveu vira texto morto, sem link.</li>
+          <li><b>O Instagram não redireciona.</b> Quem tiver o link antigo salvo cai em erro.</li>
+          <li><b>O @ antigo fica livre.</b> Qualquer pessoa pode pegar depois. O risco é baixo nesse tamanho, mas existe.</li>
+          <li><b>Material impresso</b> com o @ antigo fica velho.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="verdict">
+      <div class="k">VEREDITO</div>
+      <p>Vale trocar, e vale trocar agora — mas é a única das três que não é reversível de graça. Fazer uma vez, escolher bem, e não mexer nunca mais.</p>
+    </div>
+
+    <h3>Como fazer sem perder nada · tudo numa sessão só</h3>
+    <ol class="steps">
+      <li><span><b>Conferir o @ escolhido</b> dentro do app. A lista da página seguinte foi checada em 13/08/2026, mas o Instagram avisa na hora se está livre.</span></li>
+      <li><span><b>Trocar o @</b></span></li>
+      <li><span><b>Trocar o nome de exibição</b></span></li>
+      <li><span><b>Colar a bio nova</b></span></li>
+      <li><span><b>Avisar</b> — um story e um post curto: <i>“Mudei meu @: agora é @yuricostat72. Mesmo Yuri, mesmo frame runner verde.”</i> Deixar o story fixado num destaque por umas semanas.</span></li>
+      <li><span><b>Avisar quem marca ele</b> — clube, treinador, CPB, os atletas que ele convive. Uma mensagem para cada.</span></li>
+    </ol>
+
+    <div class="warn"><b>O Instagram limita trocas</b> de @ e de nome de exibição numa janela de dias. Escolher com calma e fazer uma vez só.</div>
+  </div>
+  <div class="ft">
+    <span>briefing interno · a conta é dele</span>
+    <span class="pg">04 / 06</span>
+  </div>
+</section>
+
+<!-- ===================== 5 HANDLES + BIO ===================== -->
+<section class="page inner">
+  <div class="hd">
+    <div class="brand">YURI COSTA</div>
+    <div class="meta">A CONVERSA · 13.08.2026</div>
+  </div>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="sec-kicker">03 · Handles · conferido em 13.08.2026</div>
+    <h2>Os @ disponíveis</h2>
+    <p class="lead">Conferido no navegador. <b>Confirmar dentro do app na hora.</b></p>
+
+    <div class="rows">
+      <div class="row">
+        <div class="h">@yuricosta</div>
+        <div class="st ko">OCUPADO</div>
+        <div class="c">Conta parada — 64 seguidores, 0 seguindo</div>
+      </div>
+      <div class="row rec">
+        <div class="h">@yuricostat72</div>
+        <div class="st ok">LIVRE · RECOMENDADO</div>
+        <div class="c">Curto, fácil de falar, carrega a classe</div>
+      </div>
+      <div class="row">
+        <div class="h">@yuricosta.t72</div>
+        <div class="st ok">LIVRE</div>
+        <div class="c">O ponto atrapalha ao ditar em voz alta</div>
+      </div>
+      <div class="row">
+        <div class="h">@yuri.costa.t72</div>
+        <div class="st ok">LIVRE</div>
+        <div class="c">Dois pontos — pior ainda de ditar</div>
+      </div>
+      <div class="row">
+        <div class="h">@yuricostaframerunning</div>
+        <div class="st ok">LIVRE</div>
+        <div class="c">Descritivo demais, longo para falar</div>
+      </div>
+      <div class="row">
+        <div class="h">@yuricabralcosta</div>
+        <div class="st ok">LIVRE</div>
+        <div class="c">Mantém o Cabral e some com o T72</div>
+      </div>
+    </div>
+
+    <div class="rec-banner">
+      <div class="kicker" style="font-size:7.5pt">Recomendado</div>
+      <div class="big">@yuricostat72</div>
+      <p>Une o nome de competição à classe, tem 13 caracteres, e se dita em voz alta sem soletrar.</p>
+    </div>
+
+    <div class="note-box">Sobre o Cabral: o nome completo é Yuri Eduardo <b>Cabral</b> Donadelli da <b>Costa</b> — as duas coisas são o nome dele. Se ele fizer questão de manter o Cabral, @yuricabralcosta resolve, ao custo de perder o T72 e ficar mais longo de falar.</div>
+
+    <h3 style="margin-top:6mm">A bio nova · 127 / 150 caracteres</h3>
+    <div class="bio-grid">
+      <div class="phone">
+        <div class="count">COLAR ASSIM</div>
+        <pre>19 anos, dois recordes brasileiros T72
+Petra · 100m 14.37 · 400m 1:04.37 · Peso F33
+Próxima parada: Cali 2026 🇨🇴
+Patrocínio: DM</pre>
+      </div>
+      <div class="whys">
+        <div class="why"><div class="num">1</div><p><b>Idade + feito</b> — é o que faz alguém parar. Mesmo gancho do pôster que já foi publicado, ou seja, já testado.</p></div>
+        <div class="why"><div class="num">2</div><p><b>A prova crua</b> — número ganha de adjetivo. As duas classes aparecem.</p></div>
+        <div class="why"><div class="num">3</div><p><b>Para onde vai</b> — dá motivo para seguir hoje, não depois.</p></div>
+        <div class="why"><div class="num">4</div><p><b>A porta comercial</b> — hoje não existe nenhuma. Sem isso, patrocinador que chega não tem como responder.</p></div>
+      </div>
+    </div>
+    <p class="shelf"><b>Prazo da linha 3:</b> depois do Cali vira resultado ou dá lugar ao próximo alvo. As linhas 1 e 2 só mudam quando a idade ou os recordes mudarem.</p>
+  </div>
+  <div class="ft">
+    <span>briefing interno · a conta é dele</span>
+    <span class="pg">05 / 06</span>
+  </div>
+</section>
+
+<!-- ===================== 6 O JEITO DE FALAR ===================== -->
+<section class="page inner">
+  <div class="hd">
+    <div class="brand">YURI COSTA</div>
+    <div class="meta">A CONVERSA · 13.08.2026</div>
+  </div>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="sec-kicker">04 · O jeito de falar</div>
+    <h2>Não é “seu perfil está errado”</h2>
+    <p class="lead">É isto, nesta ordem. <b>O teste da busca é o argumento.</b> Ele mesmo vai ver.</p>
+
+    <div class="script">
+      <div class="qmark">“</div>
+      <p>Cara, teu perfil tá escondido. A fonte é bonita, mas ela tá no campo que o Instagram usa pra te achar — quem procurar “Yuri Costa” não te encontra. Faz o teste: pede pra alguém procurar teu nome agora.</p>
+      <p>E o @ com “caball” ninguém consegue falar em voz alta. Se um jornalista te pedir o Instagram, você vai ter que soletrar.</p>
+      <p>Se a gente for mudar, é agora que é barato — com 283 seguidores quase ninguém te marcou ainda. Daqui a um ano dá trabalho.</p>
+      <p>Se quiser manter a fonte, a gente põe nos destaques. Não muda nada lá.</p>
+    </div>
+
+    <h3>Se ele gosta da fonte — e gosta, foi escolha dele</h3>
+    <p class="body" style="margin-bottom:3.5mm">A fonte decorativa dá personalidade. O problema não é a fonte, é o lugar. Ela está no único campo do perfil que a busca lê — o mais caro do Instagram para gastar com enfeite. Ela pode ficar, sem custo nenhum, em:</p>
+    <div class="keep">
+      <div>
+        <div class="t">NOME DOS DESTAQUES</div>
+        <p>A busca não lê destaque</p>
+      </div>
+      <div>
+        <div class="t">UMA LINHA DA BIO</div>
+        <p>A bio também não é indexada</p>
+      </div>
+      <div>
+        <div class="t">AS ARTES DOS POSTS</div>
+        <p>O estilo continua no feed</p>
+      </div>
+    </div>
+    <p class="body" style="margin-top:3.5mm">Mantém o estilo, libera o campo que trabalha. Não é abrir mão — é mudar de lugar.</p>
+
+    <div class="close">
+      <img src="_pdf/fechamento.jpg" alt="Yuri na pista">
+      <div class="copy">
+        <h3>A última frase importa</h3>
+        <p>O objetivo não é o perfil ficar “profissional”.</p>
+        <p class="sub">É que quem procura o Yuri <b style="color:#fff">consiga achar o Yuri</b>.</p>
+      </div>
+    </div>
+  </div>
+  <div class="ft">
+    <span>briefing interno · a conta é dele</span>
+    <span class="pg">06 / 06</span>
+  </div>
+</section>
+
+</body>
+</html>

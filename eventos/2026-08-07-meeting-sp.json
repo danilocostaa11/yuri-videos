@@ -1,0 +1,260 @@
+{
+  "slug": "2026-08-07-meeting-sp",
+  "evento": "MEETING PARALÍMPICO · LOTERIAS CAIXA 2026",
+  "local": "SÃO PAULO · 07.08.2026",
+  "data": "2026-08-07",
+  "src": "midia/2026-08-07-meeting-sp",
+  "fonte_dados": "Resultados Oficiais do evento — prints em bruto/PHOTO-2026-08-07-12-24-56.jpg e -57.jpg",
+  "atleta": {
+    "nome": "YURI COSTA",
+    "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
+    "handle": "@yuri_caball",
+    "nascimento": "2007-06-25",
+    "categoria": "Sub20",
+    "clube": "JR-SP",
+    "classe": "CATEGORIA T72  ·  FRAME RUNNING"
+  },
+  "provas": [
+    {
+      "prova": "400 METROS · T72",
+      "curto": "400m",
+      "tempo": "1:04.37",
+      "posicao": "1º LUGAR",
+      "selo": "RECORDE BRASILEIRO"
+    },
+    {
+      "prova": "100 METROS · T72",
+      "curto": "100m",
+      "tempo": "15.28",
+      "posicao": "1º LUGAR",
+      "selo": "RECORDE SUB20"
+    }
+  ],
+  "pecas": {
+    "carrossel": [
+      {
+        "nome": "capa",
+        "tipo": "manchete",
+        "foto": "IMG_5911.jpg",
+        "corte": 0.02,
+        "escurecer": 0.34,
+        "kicker": "YURI COSTA",
+        "l1": "RECORDE",
+        "l2": "Brasileiro",
+        "sub": "400 METROS T72  ·  1:04.37",
+        "veu_topo": 185,
+        "veu_inicio": -0.05,
+        "veu_potencia": 1.9,
+        "veu_forca": 250
+      },
+      {
+        "nome": "400m",
+        "tipo": "numero",
+        "prova": "400 METROS  ·  T72",
+        "tempo": "1:04.37",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE BRASILEIRO",
+        "nota": "conforme resultados oficiais",
+        "rodape": "estabelecido em 07.08.2026 · São Paulo"
+      },
+      {
+        "nome": "100m",
+        "tipo": "numero",
+        "prova": "100 METROS  ·  T72",
+        "tempo": "15.28",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE SUB20",
+        "nota": "conforme resultados oficiais",
+        "rodape": "o recorde brasileiro da prova — 14.37 — também é dele"
+      },
+      {
+        "nome": "dobradinha",
+        "tipo": "resumo",
+        "l1": "DOIS OUROS",
+        "l2": "EM UM ÚNICO DIA",
+        "ficha": "YURI COSTA · 19 ANOS · SUB20",
+        "ficha2": "Clube JR-SP  ·  São Paulo"
+      },
+      {
+        "nome": "foto",
+        "tipo": "frase",
+        "foto": "acao_t72.6.jpg",
+        "corte": 0.3,
+        "escurecer": 0.3,
+        "linhas": [
+          "O TRABALHO",
+          "APARECE NO",
+          "CRONÔMETRO"
+        ],
+        "veu_topo": 175,
+        "veu_inicio": 0.1,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      },
+      {
+        "nome": "cta",
+        "tipo": "cta",
+        "l1": "ORGULHO!",
+        "sub": "Acompanhe a trajetória do Yuri"
+      }
+    ],
+    "posters": [
+      {
+        "nome": "01_recorde",
+        "estilo": "manchete",
+        "foto": "acao_t72.6.jpg",
+        "corte": {
+          "4x5": 0.34,
+          "9x16": 0.22
+        },
+        "escurecer": 0.4,
+        "kicker": "YURI COSTA",
+        "l1": "RECORDE",
+        "l2": "Brasileiro",
+        "sub": "400 METROS T72  ·  1:04.37"
+      },
+      {
+        "nome": "02_400m",
+        "estilo": "numero",
+        "foto": "acao_t72.0.jpg",
+        "corte": {
+          "4x5": 0.3,
+          "9x16": 0.2
+        },
+        "escurecer": 0.46,
+        "prova": "400 METROS · T72",
+        "tempo": "1:04.37",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE BRASILEIRO"
+      },
+      {
+        "nome": "03_100m",
+        "estilo": "numero",
+        "foto": "acao_t71.4.jpg",
+        "corte": {
+          "4x5": 0.3,
+          "9x16": 0.2
+        },
+        "escurecer": 0.46,
+        "prova": "100 METROS · T72",
+        "tempo": "15.28",
+        "posicao": "1º LUGAR",
+        "selo": "RECORDE SUB20"
+      },
+      {
+        "nome": "04_dois_ouros",
+        "estilo": "manchete",
+        "foto": "IMG_5911.jpg",
+        "corte": {
+          "4x5": 0.02,
+          "9x16": 0.02
+        },
+        "escurecer": 0.42,
+        "kicker": "YURI COSTA",
+        "l1": "DOIS",
+        "l2": "Ouros",
+        "sub": "100m · 15.28   |   400m · 1:04.37"
+      },
+      {
+        "nome": "05_dezenove",
+        "estilo": "frase",
+        "foto": "IMG_5912.jpg",
+        "corte": {
+          "4x5": 0.1,
+          "9x16": 0.06
+        },
+        "escurecer": 0.4,
+        "linhas": [
+          "DEZENOVE",
+          "ANOS. DOIS",
+          "RECORDES."
+        ],
+        "sub": "Categoria Sub20 · Clube JR-SP · São Paulo"
+      },
+      {
+        "nome": "06_pista",
+        "estilo": "frase",
+        "foto": "IMG_0250.jpg",
+        "corte": {
+          "4x5": 0.18,
+          "9x16": 0.1
+        },
+        "escurecer": 0.44,
+        "linhas": [
+          "O TRABALHO",
+          "APARECE NO",
+          "CRONÔMETRO"
+        ],
+        "sub": "Meeting Paralímpico Loterias Caixa 2026"
+      }
+    ],
+    "reel": {
+      "nome": "REEL_recorde_brasileiro",
+      "footage": "midia/2026-08-07-meeting-sp/_bruto/IMG_0261.MOV",
+      "crossfade": 0.35,
+      "audio": {
+        "t": 58,
+        "volume": 0.85
+      },
+      "cenas": [
+        {
+          "fonte": "video",
+          "t": 70.4,
+          "dur": 3.6,
+          "kicker": "400 METROS T72",
+          "l1": "RECORDE",
+          "l2": "Brasileiro"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "numero",
+          "dur": 3.2,
+          "prova": "400 METROS · T72",
+          "tempo": "1:04.37",
+          "posicao": "1º LUGAR",
+          "selo": "RECORDE BRASILEIRO",
+          "nota": "conforme resultados oficiais"
+        },
+        {
+          "fonte": "video",
+          "t": 66.3,
+          "dur": 3.0,
+          "l1": "E NÃO PAROU AÍ"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "numero",
+          "dur": 3.2,
+          "prova": "100 METROS · T72",
+          "tempo": "15.28",
+          "posicao": "1º LUGAR",
+          "selo": "RECORDE SUB20",
+          "nota": "conforme resultados oficiais"
+        },
+        {
+          "fonte": "video",
+          "t": 73.6,
+          "dur": 2.8,
+          "l1": "DEZENOVE ANOS"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "resumo",
+          "dur": 3.2,
+          "l1": "DOIS OUROS",
+          "l2": "EM UM ÚNICO DIA",
+          "ficha": "YURI COSTA · 19 ANOS · SUB20",
+          "ficha2": "Classe T72 · Frame Running · Clube JR-SP"
+        },
+        {
+          "fonte": "cartela",
+          "tipo": "cta",
+          "dur": 3.0,
+          "l1": "ORGULHO!",
+          "sub": "Acompanhe a trajetória do Yuri"
+        }
+      ]
+    }
+  },
+  "bruto": "midia/2026-08-07-meeting-sp/_bruto"
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "2026-cali-convocacao",
+  "evento": "CALI 2026 · GRAND PRIX",
+  "local": "WORLD PARA ATHLETICS · COLÔMBIA",
+  "data": "2026-08-10",
+  "src": "midia/2026-cali-convocacao",
+  "fonte_dados": "CONVOCAÇÃO: Cali 2026 World Para Athletics Grand Prix (Colômbia) — 100m T72 e 400m T72. CORREÇÃO 07/09/2026 (Danilo): Yuri NÃO participa de arremesso de peso neste Grand Prix; não usar F33 nem peso nas peças. RECORDES: app oficial de Recordes Brasileiros — 100m T72 14.37 (01/12/2025, São Paulo) e 400m T72 1:02.83 (13/08/2026, São Paulo), prints em 11/08 e 14/08/2026. NÃO ENTRA: data da prova em Cali, arremesso, ranking, mínima paralímpica.",
+  "nota_midia": "Fotos de ARQUIVO. heroi_yuri.jpg e IMG_6077.jpg são de 13/08/2026 no Ibirapuera. Nenhuma peça afirma que a imagem é de Cali. Pôsteres: scripts/cali_layouts.py (não yuri.build).",
+  "atleta": {
+    "nome": "YURI COSTA",
+    "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
+    "handle": "@yuri_caball",
+    "nascimento": "2007-06-25",
+    "categoria": "Sub20",
+    "clube": "JR-SP",
+    "classe": "CATEGORIA T72  ·  FRAME RUNNING"
+  },
+  "provas": [
+    {
+      "prova": "100 METROS · T72",
+      "curto": "100m",
+      "tempo": "14.37",
+      "posicao": "RECORDE BR",
+      "selo": "T72"
+    },
+    {
+      "prova": "400 METROS · T72",
+      "curto": "400m",
+      "tempo": "1:02.83",
+      "posicao": "RECORDE BR",
+      "selo": "T72"
+    }
+  ],
+  "pecas": {
+    "carrossel": [
+      {
+        "nome": "capa",
+        "tipo": "manchete",
+        "foto": "heroi_yuri.jpg",
+        "corte": 0.06,
+        "escurecer": 0.34,
+        "kicker": "YURI COSTA",
+        "l1": "RUMO A",
+        "l2": "Cali",
+        "sub": "100m T72  ·  400m T72",
+        "veu_topo": 188,
+        "veu_inicio": 0.0,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      },
+      {
+        "nome": "regua",
+        "tipo": "frase",
+        "foto": "IMG_6077.jpg",
+        "corte": 0.42,
+        "escurecer": 0.36,
+        "linhas": [
+          "A RÉGUA",
+          "MUDOU DE",
+          "TAMANHO"
+        ],
+        "sub": "Grand Prix  ·  Colômbia",
+        "veu_topo": 175,
+        "veu_inicio": 0.08,
+        "veu_potencia": 1.7,
+        "veu_forca": 252
+      },
+      {
+        "nome": "400m",
+        "tipo": "frase",
+        "linhas": [
+          "400 METROS T72",
+          "1:02.83"
+        ],
+        "sub": "recorde brasileiro  ·  13.08.2026  ·  São Paulo"
+      },
+      {
+        "nome": "cta",
+        "tipo": "cta",
+        "l1": "CALI",
+        "sub": "100m e 400m  ·  T72"
+      }
+    ],
+    "posters_fonte": "scripts/cali_layouts.py — não gerar pôsteres com yuri.build",
+    "posters": []
+  }
+}

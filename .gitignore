@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# O que NÃO entra no histórico
+#
+# Este repo é a fábrica de conteúdo, não o arquivo de mídia. O material bruto
+# de cada prova (4K, HEVC, .MOV de iPhone) passa de 2 GB e o Git não lida bem
+# com binário grande: cada versão vira uma cópia inteira no histórico, o clone
+# fica inviável e o GitHub recusa arquivo acima de 100 MB.
+#
+# Regra prática: versiona-se o que gera a peça (código, ficha, texto, fonte) e
+# a peça final leve. O bruto fica no disco e no backup, fora do Git.
+# ---------------------------------------------------------------------------
+
+# Mídia bruta das provas — a maior parte do peso do projeto
+midia/
+
+# Vídeo em qualquer lugar: reels, clipes e gravações de tela
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.m4v
+*.gif
+
+# Foto original de câmera/iPhone — pesada e não editável pelo toolkit
+*.heic
+*.HEIC
+*.dng
+*.DNG
+
+# Pacote de junho/2026, anterior ao toolkit: arquivo histórico já entregue.
+# Mantido no disco como referência, sem valor de versionamento.
+frames/
+clips/
+gif/
+poster/out/
+poster/cutouts/
+
+# Peças superadas, guardadas para comparação visual
+**/_superado-*/
+**/_bruto/
+
+# macOS e Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/

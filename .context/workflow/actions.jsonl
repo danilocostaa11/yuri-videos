@@ -1,0 +1,3 @@
+{"timestamp":"2026-07-23T06:46:13.847Z","tool":"context","action":"init","status":"success","details":{"params":{"action":"init","repoPath":"/Users/danilo/WorkSpace/Yuri-videos","type":"both","semantic":true},"result":{"status":"incomplete"}}}
+{"timestamp":"2026-08-10T07:18:17.862Z","tool":"context","action":"check","status":"success","details":{"params":{"action":"check","repoPath":"/Users/danilo/WorkSpace/Yuri-videos"}}}
+{"timestamp":"2026-08-10T07:19:23.469Z","tool":"workflow-status","action":"workflow-status","status":"error","details":{"params":{},"result":{"success":false}},"error":"No workflow found. Initialize a workflow first."}

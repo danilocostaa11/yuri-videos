@@ -1,0 +1,85 @@
+{
+  "slug": "2026-08-13-circuito-internacional",
+  "evento": "CIRCUITO LOTERIAS CAIXA · FASE INTERNACIONAL",
+  "local": "ESTÁDIO DO IBIRAPUERA · SÃO PAULO · 13.08.2026",
+  "data": "2026-08-13",
+  "src": "midia/2026-08-07-meeting-sp",
+  "fonte_dados": "PROGRAMAÇÃO (não resultado) — horários informados pelo Danilo em 11/08/2026: 100M SÉRIE 9 às 10:55 e 400M SÉRIE 7 às 16:20. Dados do evento na nota do CPB de 10/08/2026, atualizada 11/08 às 14:50: https://cpb.org.br/noticias/fase-internacional-do-circuito-loterias-caixa-de-atletismo-tem-208-esportistas-no-estadio-do-ibirapuera/ — 210 atletas, 13 e 14/08, a partir das 8h, transmissão no YouTube @brasilparalimpico.",
+  "nota_midia": "ATENÇÃO: as fotos vêm de midia/2026-08-07-meeting-sp (Meeting de 07/08). São imagens de arquivo. As peças aqui são de ANÚNCIO — o texto aponta para o futuro (13.08), então não sugerem que a foto seja do dia. Regra 3 do PLANO.md respeitada. Ao gerar as peças de RESULTADO, trocar por foto do próprio dia.",
+  "atleta": {
+    "nome": "YURI COSTA",
+    "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
+    "handle": "@yuri_caball",
+    "nascimento": "2007-06-25",
+    "categoria": "Sub20",
+    "clube": "JR-SP",
+    "classe": "CATEGORIA T72  ·  FRAME RUNNING"
+  },
+  "provas": [
+    {
+      "prova": "100 METROS · T72",
+      "curto": "100m",
+      "tempo": "10:55",
+      "posicao": "SÉRIE 9",
+      "selo": "QUINTA-FEIRA"
+    },
+    {
+      "prova": "400 METROS · T72",
+      "curto": "400m",
+      "tempo": "16:20",
+      "posicao": "SÉRIE 7",
+      "selo": "QUINTA-FEIRA"
+    }
+  ],
+  "pecas": {
+    "posters": [
+      {
+        "nome": "01_vem_ai",
+        "estilo": "manchete",
+        "foto": "acao_t72.0.jpg",
+        "corte": {
+          "4x5": 0.3,
+          "9x16": 0.2
+        },
+        "escurecer": 0.46,
+        "kicker": "QUINTA · 13.08 · IBIRAPUERA",
+        "l1": "DUAS",
+        "l2": "Provas",
+        "sub": "10:55 · 100m      16:20 · 400m"
+      },
+      {
+        "nome": "02_ao_vivo",
+        "estilo": "frase",
+        "foto": "acao_t71.4.jpg",
+        "corte": {
+          "4x5": 0.28,
+          "9x16": 0.18
+        },
+        "escurecer": 0.44,
+        "linhas": [
+          "QUINTA,",
+          "AO VIVO,",
+          "DUAS VEZES."
+        ],
+        "sub": "10:55 nos 100m  ·  16:20 nos 400m  —  YouTube @brasilparalimpico"
+      },
+      {
+        "nome": "03_educativo",
+        "estilo": "frase",
+        "foto": "acao_t73.2.jpg",
+        "corte": {
+          "4x5": 0.26,
+          "9x16": 0.16
+        },
+        "escurecer": 0.5,
+        "linhas": [
+          "ISTO É",
+          "FRAME",
+          "RUNNING."
+        ],
+        "sub": "No Brasil, a gente chama de Petra.  ·  Classe T72"
+      }
+    ]
+  },
+  "bruto": "midia/2026-08-07-meeting-sp/_bruto"
+}
