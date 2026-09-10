@@ -69,6 +69,17 @@ assets/fonts/   fontes vendorizadas
 `carrossel/ clips/ frames/ gif/ poster/ reels/` na raiz são o pacote de
 **junho/2026**, anterior ao toolkit. Arquivo histórico, não é modelo.
 
+## Versionamento
+
+O repo guarda o que **gera** a peça — toolkit, ficha, texto, fonte — e a peça
+final leve. O acervo bruto de cada prova (2,2 GB em 4K, `.MOV` e `_bruto/`)
+fica fora: o Git guarda cada versão de um binário por inteiro e o GitHub
+recusa arquivo acima de 100 MB. Com isso o clone fica em ~150 MB.
+
+A exceção são as fotos que as fichas apontam na chave `foto` — essas entram,
+senão o build não roda num clone limpo. Ao criar uma prova nova, libere a foto
+usada em `.gitignore` ou rode `git add -f midia/<slug>/<foto>.jpg`.
+
 ## Convenções
 
 - Nomes de arquivo e de slug em minúsculo com hífen: `2026-08-07-meeting-sp`
