@@ -117,6 +117,31 @@ estão conectados. O Higgsfield está conectado com 75 ferramentas, mas todas
 Para um mosaico de depoimentos reais, geração é a capacidade errada. ffmpeg é a
 capacidade certa, está instalado, e o pipeline já roda.
 
+### Kinocut MCP — instalado em 11/09
+
+Instalado a pedido do Danilo: `kinocut` 1.15.1 (Apache-2.0, KyaniteLabs),
+registrado em `~/.codex/config.toml` como `[mcp_servers.kinocut]`. É o MCP de
+edição que faltava — 196 ferramentas tipadas sobre ffmpeg, local e gratuito.
+
+Validado de ponta a ponta ainda em 11/09: o servidor respondeu ao handshake MCP,
+leu um depoimento real com `video_info` e **uniu dois depoimentos com fade via
+`video_merge`**, gerando 32s em 1080×1920 corretos.
+
+O que ele acrescenta ao projeto, além do merge com transição:
+
+| Necessidade | Ferramenta |
+|---|---|
+| Juntar clipes com transição | `video_merge` (`transition`, `transition_duration`) |
+| Nome e papel na tela | `video_add_text`, `video_text_animated` |
+| Legenda queimada | `video_generate_subtitles`, `video_subtitles_styled` |
+| Transcrição automática | `video_ai_transcribe` (precisa do extra `[transcribe]`) |
+| Conferência antes de publicar | `video_release_checkpoint` |
+
+**As ferramentas só ficam callable depois de reiniciar o Codex** — a sessão atual
+carregou a lista de MCPs na inicialização. Por isso o pipeline próprio continua
+sendo o caminho garantido para 12/09; o Kinocut entra onde for melhor, com o
+`video_generate_subtitles` como ganho mais claro sobre o que já existe.
+
 | Etapa | Ferramenta | Situação |
 |---|---|---|
 | Normalização | `scripts/recebe_depoimentos.py` | Testado com 20 arquivos |
