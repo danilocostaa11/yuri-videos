@@ -10,9 +10,11 @@
 
 ## 1. Situação em 11/09
 
-`midia/2026-cali-despedida/_bruto/` está **vazia**: nenhum depoimento chegou
-até agora. A infraestrutura está pronta e testada, a lista das 20 pessoas ainda
-não foi fechada e as mensagens não foram disparadas.
+Os depoimentos chegaram na pasta recebida `depoimentos ` (com espaço no final)
+e já foram normalizados em `midia/2026-cali-despedida/tratado/`. Há **21 vídeos
+únicos**; dois arquivos repetidos foram identificados e ficaram fora da
+sequência. Os nomes foram transcritos da folha de contato e a ordem aprovada
+está em `DEPOIMENTOS-NOMES.csv` e `DEPOIMENTOS-ORDEM.md`.
 
 Isso inverte a natureza do projeto. Não é mais um plano de produção com margem —
 é uma operação de um dia em que **a captação é o caminho crítico e tudo o mais
@@ -25,8 +27,9 @@ em melhorar o pipeline, está em não travar quando o material começar a cair.
 | Recepção e normalização | Pronta e testada com 20 vídeos |
 | Bug de truncamento silencioso | Encontrado e corrigido em 10/09 |
 | Identidade visual (cartelas, cor, fonte) | Já consolidada no projeto |
-| **Lista das 20 pessoas** | **Pendente — bloqueia a captação** |
-| **Depoimentos recebidos** | **0** |
+| Lista e identificação | Preenchida na folha de contato |
+| **Depoimentos recebidos** | **21 vídeos únicos normalizados** |
+| Ordem de montagem | **14 → 01 e 15 → 02; demais preservados** |
 
 ## 2. A decisão que assumo sozinho: montar com o que chegar
 
@@ -72,7 +75,9 @@ depoimento e escolho a janela de 5 a 12 segundos que carrega o momento — não 
 começo, que quase sempre é "oi, tudo bem, então…".
 
 Saída: uma ficha `eventos/2026-cali-despedida.json` com as cenas, cada uma
-apontando seu arquivo, seu `t` de início e sua `dur`.
+apontando seu arquivo, seu `t` de início e sua `dur`. A ordem-base e os nomes
+estão em `calendario/DEPOIMENTOS-NOMES.csv`; os trechos exatos ainda serão
+selecionados ouvindo as transcrições e assistindo aos vídeos.
 
 ### Etapa 3 — Montagem
 
@@ -167,15 +172,16 @@ que o avião sai.
 
 ## 6. O que preciso de você
 
-1. **A lista das 20 pessoas** — nome e papel. É o que destrava as mensagens
-   individuais e a estrutura de camadas.
-2. **Quem é núcleo** — 5 ou 6 que sustentam 10 a 12 segundos sozinhos.
+1. **Papel e camada** de cada pessoa, caso queira que os nomes entrem na edição
+   com uma hierarquia específica.
+2. **Quem é núcleo** — 5 ou 6 que sustentam 10 a 12 segundos sozinhos. Se não
+   houver indicação, escolho depois de ouvir o material.
 3. **Destino** — versão íntima para o Yuri, corte público, ou ambos.
 4. **Material de arquivo** — foto de infância, vídeo antigo. Abriria o primeiro
    movimento com força que depoimento nenhum alcança.
 
-Sem o item 1, a captação não começa; os outros três eu consigo decidir com
-critério e você corrige na revisão.
+Os vídeos já permitem iniciar a seleção e o primeiro corte; os itens acima só
+refinam a edição e podem ser preenchidos durante a revisão.
 
 ## 7. Meu compromisso operacional para 12/09
 
