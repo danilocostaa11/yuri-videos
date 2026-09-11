@@ -15,6 +15,9 @@ e já foram normalizados em `midia/2026-cali-despedida/tratado/`. Há **21 víde
 únicos**; dois arquivos repetidos foram identificados e ficaram fora da
 sequência. Os nomes foram transcritos da folha de contato e a ordem aprovada
 está em `DEPOIMENTOS-NOMES.csv` e `DEPOIMENTOS-ORDEM.md`.
+Após a revisão solicitada, o primeiro corte usa **19 depoimentos**: os
+identificadores 02 e 14 foram retirados. A abertura de Cali, com 6,47s, foi
+adicionada antes da primeira fala para poder ser cortada depois, se necessário.
 
 Isso inverte a natureza do projeto. Não é mais um plano de produção com margem —
 é uma operação de um dia em que **a captação é o caminho crítico e tudo o mais
