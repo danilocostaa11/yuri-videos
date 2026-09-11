@@ -221,3 +221,9 @@ Os novos vídeos foram normalizados para 1080×1920, 30 fps e áudio nivelado
 antes da montagem. Os arquivos dos pais foram preservados integralmente por
 serem mensagens finais; eles ultrapassam 20 segundos, conforme a duração
 necessária para manter o sentido das falas.
+
+Após a revisão técnica, o bloco dos depoimentos foi reconstruído com o filtro
+`concat`, reinício de timestamps por clipe e correção de áudio assíncrono. Isso
+removeu o atraso progressivo de sincronização labial observado na primeira
+montagem. A entrega foi exportada em **2160×3840 (4K vertical)**, H.264 High
+4:2:0 e AAC estéreo a 48 kHz, em formato compatível com QuickTime.

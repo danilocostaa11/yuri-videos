@@ -27,4 +27,4 @@ cartelas finais com efeito de máquina de escrever.
 
 `saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_FINAL_31_DEPOIMENTOS_9x16.mp4`
 
-Formato: 1080×1920, H.264 + AAC, 10min30s.
+Formato: 2160×3840 (4K vertical), H.264 High 4:2:0 + AAC 48 kHz, 10min41s.
