@@ -22,6 +22,11 @@ Na versão final de trabalho, a abertura foi ampliada para aproximadamente 9,7s
 com o pôster enviado, imagens de Cali e fotos de treino. O encerramento tem
 aproximadamente 34s, com fotos do Yuri e o trecho enviado de “Sonhar”. O arquivo
 renderizado é `saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_final_9x16.mp4`.
+Uma revisão posterior acrescenta uma ponte em dissolve, entrada gradual da
+música e três cartelas com efeito de máquina de escrever: “Cada abraço virou
+coragem”, “Vai com fé, Yuri. Cali é o próximo capítulo” e “O Brasil está com
+você”. O corte revisado está em
+`saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_final_textos_9x16.mp4`.
 
 Isso inverte a natureza do projeto. Não é mais um plano de produção com margem —
 é uma operação de um dia em que **a captação é o caminho crítico e tudo o mais
