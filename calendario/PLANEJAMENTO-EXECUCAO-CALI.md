@@ -204,3 +204,20 @@ refinam a edição e podem ser preenchidos durante a revisão.
   mesmo incompleto, para você ver o tom antes do corte final.
 - Não gasto tempo aprimorando o pipeline amanhã. Ele está pronto; amanhã é dia
   de usar.
+
+## 8. Atualização final — novos depoimentos recebidos
+
+Após a entrada de novos vídeos, a montagem final passou a ter **31
+depoimentos**. O vídeo do treinador foi incluído imediatamente antes do núcleo
+familiar final. A ordem obrigatória solicitada foi respeitada: **Danilo pai** é
+o penúltimo depoimento e **Mirella mãe** é o último.
+
+O encerramento começa depois da fala da mãe, com dissolve, trecho de “Sonhar”
+e cartelas em efeito de máquina de escrever. A versão validada é:
+
+`saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_FINAL_31_DEPOIMENTOS_9x16.mp4`
+
+Os novos vídeos foram normalizados para 1080×1920, 30 fps e áudio nivelado
+antes da montagem. Os arquivos dos pais foram preservados integralmente por
+serem mensagens finais; eles ultrapassam 20 segundos, conforme a duração
+necessária para manter o sentido das falas.
