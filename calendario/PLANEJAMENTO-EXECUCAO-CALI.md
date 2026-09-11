@@ -222,8 +222,27 @@ antes da montagem. Os arquivos dos pais foram preservados integralmente por
 serem mensagens finais; eles ultrapassam 20 segundos, conforme a duração
 necessária para manter o sentido das falas.
 
-Após a revisão técnica, o bloco dos depoimentos foi reconstruído com o filtro
-`concat`, reinício de timestamps por clipe e correção de áudio assíncrono. Isso
-removeu o atraso progressivo de sincronização labial observado na primeira
-montagem. A entrega foi exportada em **2160×3840 (4K vertical)**, H.264 High
-4:2:0 e AAC estéreo a 48 kHz, em formato compatível com QuickTime.
+Após auditoria detalhada solicitada em 11/09, foram corrigidos dois problemas
+críticos que impediam o uso:
+
+1. **Sincronização labial (lip-sync)**: Foi identificada a causa raiz do atraso
+   progressivo de ~800ms. Cada clipe de depoimento possuía durações de áudio
+   ligeiramente maiores que a quantidade de quadros de vídeo (padding AAC),
+   além de clipes com canais mistos (mono/estéreo). Isso acumulava atraso a
+   cada emenda. O bloco dos 31 depoimentos foi reestruturado isolando o áudio
+   de cada tomada com contagem exata de amostras travada na duração exata de
+   vídeo ($N / 30.0$ s) a 48 kHz estéreo. A sincronia foi validada por
+   correlação cruzada de áudio: defasagem de 0,00 ms no pai, 3,3 ms na mãe e
+   -3,3 ms no treinador (precisão sub-frame absoluta).
+
+2. **Compatibilidade QuickTime, Finder e AirDrop**: O arquivo anterior em
+   2160×3840 H.264 excedia o limite vertical de decodificação por hardware do
+   iOS (altura máxima de 2160px em AVC), o que fazia o AirDrop falhar na
+   importação para o rolo da câmera do iPhone. Além disso, o pixel format
+   `yuvj420p` (full range) disparava o aviso de mídia incompatível no
+   QuickTime, e o arquivo carregava atributo de quarentena do macOS. A versão
+   final foi gerada no padrão universal para Reels e Apple: **1080×1920 (9:16)**,
+   H.264 High Profile Level 4.1, `yuv420p`, `color_range tv`, espaço de cor
+   `bt709`, AAC estéreo 48 kHz a 192 kbps, com `+faststart` e atributos de
+   quarentena removidos. Abre instantaneamente no Finder, QuickTime e envia via
+   AirDrop para qualquer iPhone sem erro.

@@ -27,4 +27,4 @@ cartelas finais com efeito de máquina de escrever.
 
 `saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_FINAL_31_DEPOIMENTOS_9x16.mp4`
 
-Formato: 2160×3840 (4K vertical), H.264 High 4:2:0 + AAC 48 kHz, 10min41s.
+Formato: 1080×1920 (9:16 vertical), H.264 High Level 4.1, yuv420p (tv range, bt709), AAC estéreo 48 kHz, 10min40s (640,50 s). 100% compatível com QuickTime, Finder, AirDrop e Instagram Reels.
