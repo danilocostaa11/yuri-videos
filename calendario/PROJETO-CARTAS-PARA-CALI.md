@@ -1,181 +1,195 @@
 # Projeto CARTAS PARA CALI — vídeo-mosaico de despedida
 
 > **Squad convocado:** `aiox-master` (Orion, orquestração) · `xquads-storytelling`
-> (Matthew Dicks, Kindra Hall, Story Chief) · `xquads-copy-squad` (direção das
-> instruções de gravação) · `maestro` (elementos gerados, se necessário) ·
-> toolkit `yuri/` para cartelas e montagem.
+> (Matthew Dicks, Kindra Hall, Story Chief) · `xquads-copy-squad` (perguntas de
+> captação) · toolkit `yuri/` para cartelas, montagem e identidade.
 >
-> **Escrito em 10/09/2026.** Yuri viaja para Cali dia **12/09** — restam
-> **2 dias** até o embarque. Este documento é o plano de execução, não um
-> exercício conceitual: a parte que trava tudo é a captação, e ela precisa
-> começar **hoje**.
+> **Escrito em 10/09/2026, atualizado com o escopo real: ~20 pessoas**, família e
+> amigos. Yuri embarca para Cali em **12/09** — restam **2 dias**.
 
 ---
 
-## 1. A decisão que define o projeto
+## 1. O que muda com 20 pessoas
 
-O pedido é "20 segundos de cada pessoa importante, e no final uma edição". A
-armadilha é tratar isso como uma colagem de depoimentos. Vinte segundos por
-pessoa, com oito pessoas, dá 2m40 de gente falando — e depoimento sequencial
-cansa por volta do terceiro. Ninguém assiste até o fim, inclusive o Yuri.
+Vinte pessoas a 20 segundos cada dá **6min40 de material bruto**. Se cada uma
+aparecesse por igual num corte sequencial, o vídeo teria quase sete minutos e
+ninguém chegaria ao fim — nem o Yuri.
 
-O que sustenta a peça é o oposto: **cada pessoa entrega UM momento, e a edição
-constrói a escalada.** É o princípio do Matthew Dicks — a história não é o
-evento, é o instante de cinco segundos em que alguém mudou. A mãe não fala
-"estou orgulhosa"; ela conta o dia em que percebeu que ele ia conseguir. O
-Diego não diz "ele é dedicado"; ele conta o momento em que viu que a classe
-estava errada e resolveu brigar.
+Por outro lado, 20 pessoas é exatamente o que torna a peça forte, desde que a
+edição pare de tratá-las como iguais. A referência aqui é coral, não fila: uma
+voz puxa, outras respondem, e no fim todas cantam juntas.
 
-Os 20 segundos viram, então, **teto de captação, não meta**. Grava-se 20, usa-se
-de 6 a 12 na edição final. É essa folga que permite escolher o melhor trecho de
-cada um em vez de aceitar o que veio.
+Isso exige uma decisão que não dá para adiar: **nem todo mundo tem o mesmo
+tempo de tela.** Não por importância pessoal, mas por função narrativa. E o
+recurso que resolve o problema político disso é o movimento final — lá **todo
+mundo aparece**, sem exceção, em cortes rápidos. Ninguém fica de fora do vídeo;
+o que varia é quanto tempo cada um sustenta sozinho.
 
-## 2. Arquitetura narrativa — quatro movimentos
+| Cenário | Duração | Leitura |
+|---|---|---|
+| Sequencial, todos por igual | **6m50** | Ninguém assiste até o fim |
+| **Versão Yuri (íntima, completa)** | **~3m15** | Para ele assistir, sozinho ou com a família |
+| **Corte público (Instagram)** | **~1m45** | O que vai ao ar no perfil |
+| Corte curto (Story/Reels) | ~1m00 | Chamada para o corte completo |
 
-Estrutura Normal → Explosão → Novo Normal (Kindra Hall), adaptada para o
-mosaico. A ordem das pessoas **não** é hierárquica (quem é mais próximo
-primeiro): é emocional.
+A recomendação é produzir a **versão Yuri** primeiro. O corte público sai dela
+por subtração, e não o contrário — o material íntimo é que define o que vale
+mostrar.
 
-| Movimento | Quem entra | Função | Duração alvo |
+## 2. Arquitetura em três camadas
+
+Cada pessoa entra em uma camada. A definição é sua, mas o critério sugerido é
+**proximidade da história**, não afeto.
+
+| Camada | Quantas | Tempo na tela | Quem tipicamente |
 |---|---|---|---|
-| **1. De onde ele veio** | Família — mãe, pai, irmãos | Ancorar. Quem conheceu o Yuri antes da pista. | ~20s |
-| **2. Quem construiu o atleta** | Sandro (pilates/reabilitação), Diego (treinador) | O ofício. A briga pela classificação justa. | ~25s |
-| **3. Quem corre junto** | Amigos, colegas de treino, clube JR-SP | Pertencimento. O time por trás do individual. | ~20s |
-| **4. O que esperam de Cali** | Todos, em corte rápido | A escalada. Frases curtas, uma emenda na outra. | ~25s |
+| **Núcleo** | 5 a 6 | 10 a 12s cada | Mãe, pai, irmãos, Diego (treinador), Sandro (reabilitação) |
+| **Círculo** | 8 a 10 | 5 a 6s cada | Avós, tios, primos, colegas de treino, amigos próximos |
+| **Coro** | **todos os 20** | 2 a 3s cada | Todo mundo, incluindo núcleo e círculo |
 
-Fecho: cartela com `RUMO A CALI` no sistema gráfico que já existe, e o silêncio
-depois da última voz. **Alvo total: 1min30 a 2min.**
+O coro é a chave. É onde as 20 pessoas aparecem em sequência rápida dizendo uma
+frase curta — e é o trecho que provoca a reação mais forte, porque revela de
+uma vez o tamanho da torcida. Ele fecha o vídeo.
 
-O movimento 4 é o que transforma a peça. Em vez de cada pessoa ter seu bloco
-fechado, todos voltam no final em cortes de 2 a 3 segundos. É o recurso que dá
-sensação de coro — muita gente torcendo pela mesma coisa.
+### Os quatro movimentos
 
-## 3. Captação — o que dispara hoje
+1. **De onde ele veio** (~25s) — família do núcleo. Quem conheceu o Yuri antes
+   da pista. Se houver foto ou vídeo antigo, é aqui que entra.
+2. **Quem construiu o atleta** (~30s) — Diego e Sandro. O ofício e a briga pela
+   classificação justa, que é o conflito real da história dele.
+3. **Quem corre junto** (~50s) — o círculo inteiro, em cortes de 5 a 6s.
+   Pertencimento: o time por trás de um esporte individual.
+4. **O coro** (~50s) — os 20, em cortes de 2 a 3s, cada um com uma frase.
+   Fecha em cartela `RUMO A CALI` e silêncio.
 
-Esta é a única parte com prazo real. Vídeo não se recupera depois do embarque.
+## 3. Captação — dispara hoje
 
-### 3.1 A mensagem para enviar a cada pessoa
+Com 20 pessoas, a captação deixa de ser detalhe e vira o gargalo. Duas
+consequências práticas: mande as mensagens **todas de uma vez, hoje**, e conte
+com uma taxa de resposta abaixo de 100% — é normal chegarem 14 ou 16.
 
-Copiar e colar, trocando só a pergunta:
+### 3.1 Mensagem para enviar
 
-> Oi, [nome]! Estamos fazendo um vídeo surpresa para o Yuri antes de ele
-> embarcar para a Colômbia, dia 12. Você grava um vídeo curto pra ele?
+> Oi, [nome]! Estamos fazendo um vídeo surpresa pro Yuri antes de ele embarcar
+> pra Colômbia, dia 12. Você grava um vídeo curtinho pra ele?
 >
 > **Como gravar:**
 > • Celular **na vertical**, na altura dos olhos
-> • Perto de uma janela ou de uma luz, **nunca com a luz atrás de você**
-> • Lugar **silencioso** — som ruim estraga mais que imagem ruim
-> • **Até 20 segundos.** Pode falar menos, sem problema
-> • Fala **direto pro Yuri**, com "você", como se ele estivesse na sua frente
+> • Perto de uma janela ou luz — **nunca com a luz atrás de você**
+> • Lugar **silencioso**: som ruim atrapalha mais que imagem ruim
+> • **Até 20 segundos**
+> • Fala **direto pro Yuri**, de "você", como se ele estivesse na sua frente
 >
-> **O que falar:** [PERGUNTA ESPECÍFICA — ver 3.2]
+> **São dois vídeos:**
+> 1. [PERGUNTA ESPECÍFICA — tabela abaixo]
+> 2. **Uma frase só:** o que você quer que ele lembre na hora da largada?
 >
-> Se errar, grava de novo e manda as duas. Manda **hoje** se der, ou até amanhã
-> de manhã, no máximo.
+> Manda **hoje** se der, ou até amanhã cedo no máximo.
 
-### 3.2 A pergunta muda por pessoa — e é isso que salva o material
+O segundo vídeo é obrigatório para todos — ele é a matéria-prima do coro. É o
+pedido mais barato de atender e o de maior rendimento na edição.
 
-Perguntar "manda um recado" produz o mesmo vídeo genérico oito vezes. Cada
-pessoa recebe uma pergunta que só ela pode responder:
+### 3.2 A pergunta muda por pessoa
 
-| Pessoa | Pergunta a enviar |
+Pedir "manda um recado" produz vinte vezes o mesmo vídeo. Cada pessoa recebe
+uma pergunta que só ela consegue responder:
+
+| Pessoa | Pergunta |
 |---|---|
 | **Mãe / pai** | "Qual foi o momento em que você percebeu que ele ia conseguir? Conta esse dia." |
 | **Irmãos** | "O que você vê nele que as outras pessoas não veem?" |
-| **Diego (treinador)** | "Conta o dia em que você viu que a classificação dele estava errada e resolveu brigar por isso." |
-| **Sandro (pilates/reabilitação)** | "Como ele estava quando te conheceu, e como ele está agora?" |
+| **Diego (treinador)** | "Conta o dia em que você viu que a classificação dele estava errada e resolveu brigar." |
+| **Sandro (reabilitação)** | "Como ele estava quando te conheceu, e como ele está hoje?" |
+| **Avós** | "O que você lembra dele pequeno que ninguém mais lembra?" |
+| **Tios e primos** | "Qual foi a primeira vez que você pensou 'esse menino é atleta'?" |
 | **Colegas de treino** | "O que ele faz no treino que ninguém vê?" |
 | **Amigos** | "O que você vai estar fazendo no dia em que ele correr em Cali?" |
-| **Todos (segunda pergunta curta)** | "Uma frase só: o que você quer que ele lembre quando estiver na linha de largada?" |
 
-A última pergunta é a matéria-prima do movimento 4. Peça-a a **todo mundo**,
-junto com a pergunta principal — são dois vídeos curtos por pessoa, não um.
+### 3.3 Recepção — o script já existe e está testado
 
-### 3.3 Recepção
+Vinte celulares diferentes produzem vinte padrões: retrato e paisagem, 720p e
+4K, 24 a 60fps, áudio de sussurro a estouro. Montar isso direto dá um vídeo que
+pula de enquadramento e de volume a cada corte.
 
-Tudo cai em `midia/2026-cali-despedida/_bruto/`, com nome
-`<papel>-<nome>.mp4` — `mae-ana.mp4`, `treinador-diego.mp4`. WhatsApp comprime
-vídeo: peça para enviarem **como documento/arquivo** quando possível, ou por
-AirDrop se for presencial. Se vier comprimido, ainda serve — o vídeo é vertical
-e vai para o Instagram ou para uma tela de celular.
+```bash
+python3 scripts/recebe_depoimentos.py midia/2026-cali-despedida/_bruto
+```
 
-## 4. Montagem — o que o toolkit já faz e o que falta
+O script põe tudo em 1080×1920, 30fps, com áudio nivelado por EBU R128, e
+relata o que cada arquivo era. Quem gravou **na horizontal** é encaixado inteiro
+sobre fundo desfocado, sem cortar o rosto. Quem mandou **sem áudio** ou passou
+de 20s aparece no relatório para você cobrar nova gravação a tempo.
 
-O `yuri/pecas.py` já monta reel 9:16 com cartelas, overlay sobre filmagem,
-crossfade e trilha de áudio ambiente, via ffmpeg. Ele foi escrito para um caso
-diferente — recortar trechos de **um** arquivo de footage por tempo (`t` e
-`dur`) — e o mosaico precisa de **vários arquivos**, um por pessoa.
+Nomeie os arquivos como `<papel>-<nome>.mp4` — `mae-ana.mp4`,
+`treinador-diego.mp4`, `amigo-lucas.mp4`. O papel no nome é o que vira a
+cartela na tela e o que organiza a edição.
 
-**A lacuna concreta:** `reel()` lê `cfg["footage"]` como caminho único. Para
-este projeto, cada cena precisa apontar seu próprio arquivo. É uma mudança
-pequena e localizada: aceitar `c["arquivo"]` na cena e cair para o
-`footage` global quando ausente. Mantém tudo que já funciona e destrava o
-mosaico. **Estimativa: 30 a 40 minutos**, com o resto do pipeline intacto.
+## 4. Montagem
 
-Também entram:
+O `yuri/pecas.py` já monta reel 9:16 com cartelas, overlay, crossfade e áudio.
+Ele foi escrito para recortar trechos de **uma** filmagem; o mosaico precisa de
+um arquivo por pessoa. **Isso já foi implementado e testado**: cada cena aceita
+`"arquivo"` e cai para o `footage` global quando ausente, então as fichas
+antigas seguem funcionando — o reel de 13/08 regera idêntico, com os mesmos
+19,4s.
 
-- **Normalização** — celulares diferentes geram resolução, rotação e volume
-  diferentes. Padronizar em 1080×1920, 30fps, e normalizar o áudio (`loudnorm`
-  do ffmpeg) para ninguém sair mais alto que os outros.
-- **Cartela de nome** — a cada pessoa nova, o nome e o papel entram em faixa
-  discreta sobre a imagem, no sistema gráfico do projeto. Reaproveita
-  `_overlay_reel()`.
-- **Legenda queimada** — áudio de celular falha; legenda garante compreensão e
-  permite assistir sem som. Este é o item mais custoso em tempo.
-- **Respeito à base** — se for para Story, os 300px inferiores continuam
-  reservados. `scripts/verifica_pecas.py` não cobre vídeo ainda; a checagem
-  aqui é visual.
+O que a montagem acrescenta:
+
+- **Cartela de nome** — nome e papel em faixa discreta a cada pessoa nova, no
+  sistema gráfico do projeto.
+- **Ritmo decrescente** — cortes longos no início, cada vez mais curtos até o
+  coro. É o que cria sensação de aceleração sem efeito nenhum.
+- **Legenda queimada** — áudio de celular falha e o vídeo será assistido sem
+  som em algum momento. É o item mais custoso em tempo; no corte público é
+  inegociável, na versão íntima é opcional.
 
 ## 5. Skills — quem faz o quê
 
 | Etapa | Skill / agente | Papel concreto |
 |---|---|---|
-| Orquestração e sequência | `aiox-master` (Orion) | Mantém o prazo e a ordem de execução |
+| Orquestração e prazo | `aiox-master` (Orion) | Ordem de execução, o que corta se atrasar |
 | Arquitetura narrativa | `xquads-storytelling` — Matthew Dicks, Kindra Hall | Momento de cinco segundos; Normal→Explosão→Novo Normal |
 | Perguntas de captação | `xquads-copy-squad` | Formulação que evita resposta genérica |
-| Seleção dos melhores trechos | `xquads-storytelling` — Story Chief | Escolhe o corte de cada depoimento e a ordem |
-| Cartelas e identidade | toolkit `yuri/brand.py` | Cor, fonte, moldura já consolidadas |
-| Montagem e transição | toolkit `yuri/pecas.py` + ffmpeg | Cortes, crossfade, áudio, render final |
-| Elementos gerados | `maestro` | **Só se necessário** — ver §6 |
-| Verificação | `scripts/verifica_pecas.py` + revisão visual | Formato e área segura |
+| Escolha dos trechos e ordem | `xquads-storytelling` — Story Chief | Qual corte de cada um, em que sequência |
+| Recepção e normalização | `scripts/recebe_depoimentos.py` | 20 celulares → um padrão só |
+| Cartelas e identidade | `yuri/brand.py` | Cor, fonte, moldura já consolidadas |
+| Montagem e transições | `yuri/pecas.py` + ffmpeg | Cortes, crossfade, áudio, render |
+| Elementos gerados | `maestro` | Só se necessário — ver §6 |
 
-## 6. Uma ressalva sobre "elementos"
+## 6. Sobre "elementos e transições"
 
-O pedido menciona elementos e transições. Vale uma posição franca: numa peça
-cujo valor inteiro está na verdade dos depoimentos, efeito visual chamativo
-**trabalha contra**. Transição de fade simples, nome em tipografia limpa,
-silêncio nos momentos certos — isso valoriza. Partícula animada, glitch e
-zoom agressivo transformam emoção em publicidade.
+Vale uma posição franca: numa peça cujo valor está inteiro na verdade dos
+depoimentos, efeito visual chamativo trabalha contra. Fade simples, nome em
+tipografia limpa e silêncio nos momentos certos valorizam. Partícula animada,
+glitch e zoom agressivo transformam emoção em publicidade.
 
-A proposta é usar o sistema gráfico que já existe (ouro, DIN condensada,
-moldura discreta) e reservar o `maestro` para no máximo uma peça de abertura.
+A proposta é usar o sistema gráfico que já existe — ouro, DIN condensada,
+moldura discreta — e reservar o `maestro` no máximo para uma abertura.
 Qualquer geração paga passa por cotação e aprovação explícita antes de rodar.
 
-## 7. Cronograma até o embarque
+## 7. Cronograma
 
 | Quando | O quê | Quem |
 |---|---|---|
-| **10/09, hoje** | Fechar a lista de pessoas e disparar as mensagens | Danilo |
-| **10/09, noite** | Ajuste no toolkit para múltiplos arquivos por cena | Codex |
-| **11/09, manhã** | Recepção e normalização do que chegou; cobrar quem faltou | Ambos |
-| **11/09, tarde** | Seleção dos trechos, ordem final, cartelas | Codex + Story Chief |
-| **11/09, noite** | Primeiro corte completo para você revisar | Codex |
-| **12/09, manhã** | Ajustes, legendas, render final | Codex |
+| **10/09 hoje** | Fechar a lista dos 20 e disparar todas as mensagens | Danilo |
+| **11/09 manhã** | Rodar a recepção no que chegou; cobrar quem faltou | Ambos |
+| **11/09 tarde** | Seleção de trechos, camadas, ordem, cartelas | Codex + Story Chief |
+| **11/09 noite** | Primeiro corte da versão Yuri para você revisar | Codex |
+| **12/09 manhã** | Ajustes, legendas, render final e corte público | Codex |
 | **12/09** | Entrega antes do embarque | — |
 
-**O risco real é a captação, não a edição.** Se até a manhã de 11/09 tiverem
-chegado poucos vídeos, o plano se adapta: menos pessoas com mais tempo cada,
-mantendo os quatro movimentos. O que não se recupera é o vídeo que ninguém
-gravou.
+**O risco é a captação, não a edição.** Se na manhã de 11/09 tiverem chegado
+poucos vídeos, o plano se adapta sozinho: com 10 pessoas, o núcleo ganha mais
+tempo e o coro encolhe, mantendo os quatro movimentos. O que não se recupera é
+o vídeo que ninguém gravou.
 
-## 8. Decisões que dependem de você
+## 8. O que ainda depende de você
 
-1. **Destino da peça** — vídeo íntimo para o Yuri assistir, conteúdo público no
-   Instagram, ou os dois (o corte público exige cuidado extra com o que a
-   família expõe).
-2. **Lista de pessoas** — nomes e papéis, para eu preparar a pergunta de cada um.
-3. **Formato de gravação** — celular de cada um à distância, ou você grava
-   presencialmente.
-4. **Se há material de arquivo** — foto de infância, vídeo antigo, imagem da
-   adoção. Isso abriria o movimento 1 com força que depoimento nenhum alcança.
+1. **Destino** — versão íntima para o Yuri, corte público no Instagram, ou os
+   dois. O corte público exige cuidado extra com o que a família expõe.
+2. **A lista dos 20** — nome e papel de cada um, para eu montar a pergunta
+   individual e já deixar a estrutura de camadas pronta.
+3. **Quem é núcleo** — 5 ou 6 nomes que sustentam 10 a 12 segundos sozinhos.
+4. **Material de arquivo** — foto de infância, vídeo antigo, imagem da adoção.
+   Abriria o movimento 1 com uma força que depoimento nenhum alcança.
 

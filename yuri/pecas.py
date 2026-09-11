@@ -308,6 +308,18 @@ def _overlay_reel(ev, c):
     return img
 
 
+def _duracao(caminho):
+    """Duração real de um arquivo, em segundos."""
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "csv=p=0:nk=1", caminho],
+        capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
+
+
 def reel(ev, saida, tmp):
     cfg = ev["pecas"]["reel"]
     os.makedirs(saida, exist_ok=True)
@@ -348,7 +360,15 @@ def reel(ev, saida, tmp):
                             "-vf", z, "-t", str(dur), "-an", "-c:v", "libx264",
                             "-pix_fmt", "yuv420p", "-r", str(FPS), seg], check=True)
             print(f"  ✓ cena {i} — cartela ({dur}s)")
-        segs.append((seg, dur))
+        # A duração real pode ser menor que a pedida: basta o trecho pedido
+        # passar do fim do arquivo. Se o crossfade seguinte for calculado pela
+        # duração pedida, o offset cai fora do vídeo e o ffmpeg trunca a
+        # montagem inteira em silêncio — some tudo depois da primeira emenda.
+        real = _duracao(seg)
+        if real and abs(real - dur) > 0.12:
+            print(f"      ⚠ cena {i}: pedido {dur}s, disponível {real:.1f}s — "
+                  f"usando {real:.1f}s")
+        segs.append((seg, real or dur))
 
     XF = cfg.get("crossfade", 0.35)
     cur, acc = segs[0]
