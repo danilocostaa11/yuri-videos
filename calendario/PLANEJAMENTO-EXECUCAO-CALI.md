@@ -18,6 +18,10 @@ está em `DEPOIMENTOS-NOMES.csv` e `DEPOIMENTOS-ORDEM.md`.
 Após a revisão solicitada, o primeiro corte usa **19 depoimentos**: os
 identificadores 02 e 14 foram retirados. A abertura de Cali, com 6,47s, foi
 adicionada antes da primeira fala para poder ser cortada depois, se necessário.
+Na versão final de trabalho, a abertura foi ampliada para aproximadamente 9,7s
+com o pôster enviado, imagens de Cali e fotos de treino. O encerramento tem
+aproximadamente 34s, com fotos do Yuri e o trecho enviado de “Sonhar”. O arquivo
+renderizado é `saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_final_9x16.mp4`.
 
 Isso inverte a natureza do projeto. Não é mais um plano de produção com margem —
 é uma operação de um dia em que **a captação é o caminho crítico e tudo o mais

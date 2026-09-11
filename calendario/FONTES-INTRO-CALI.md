@@ -12,3 +12,14 @@ a abertura seja publicada fora do uso privado.
 
 As fotos de treino são arquivos já existentes no projeto, em
 `midia/2026-cali-convocacao/` e `midia/2026-08-07-meeting-sp/`.
+
+## Materiais enviados para o corte final
+
+O pôster `midia/2026-cali-despedida/f799c94b-91c8-4d16-8a99-35e815b1f10c.JPG`
+abre a peça. As imagens `colom.jpg` e `colombia.jpg` também foram enviadas
+para a abertura pelo usuário e mantêm marca d'água Getty Images; substituir por
+arquivos licenciados sem marca antes de uma publicação pública.
+
+O encerramento usa o arquivo de áudio enviado
+`MC Gui - Sonhar - América • Songs (youtube).mp3`, no trecho aproximado
+00:48–01:22, com as fotos de treino e competição já existentes no projeto.

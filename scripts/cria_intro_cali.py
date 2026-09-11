@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = Path("/tmp/kino-cali-20260911/intro-slides")
+OUT_FINAL = Path("/tmp/kino-cali-20260911/final-slides")
 W, H = 1080, 1920
 FONT_BOLD = ROOT / "assets/fonts/yuri_bold.ttf"
 FONT_REG = ROOT / "assets/fonts/yuri_reg.ttf"
@@ -23,7 +24,7 @@ def texto_com_sombra(draw, xy, texto, font, fill=(255, 255, 255, 255), anchor="m
     draw.text((x, y), texto, font=font, fill=fill, anchor=anchor)
 
 
-def quadro(foto: Path, titulo: str = "", subtitulo: str = ""):
+def quadro(foto: Path, titulo: str = "", subtitulo: str = "", linha=True):
     img = Image.open(foto).convert("RGB")
     base = ImageOps.fit(img, (W, H), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
     base = base.convert("RGBA")
@@ -40,25 +41,42 @@ def quadro(foto: Path, titulo: str = "", subtitulo: str = ""):
         texto_com_sombra(draw, (W // 2, 250), titulo, fonte(FONT_BOLD, 82))
     if subtitulo:
         texto_com_sombra(draw, (W // 2, 355), subtitulo, fonte(FONT_REG, 38), anchor="mm")
-    draw.rectangle((70, H - 245, 1010, H - 241), fill=(255, 211, 0, 255))
+    if linha:
+        draw.rectangle((70, H - 245, 1010, H - 241), fill=(255, 211, 0, 255))
     return base.convert("RGB")
 
 
 def main():
     fontes = ROOT / "midia/2026-cali-despedida/intro/fontes"
     treino = ROOT / "midia/2026-08-07-meeting-sp"
-    prova = ROOT / "midia/2026-08-07-meeting-sp"
+    despedida = ROOT / "midia/2026-cali-despedida"
+    convocacao = ROOT / "midia/2026-cali-convocacao"
+    internacional = ROOT / "midia/2026-08-13-loterias-caixa-internacional"
     OUT.mkdir(parents=True, exist_ok=True)
+    OUT_FINAL.mkdir(parents=True, exist_ok=True)
     cenas = [
+        (despedida / "f799c94b-91c8-4d16-8a99-35e815b1f10c.JPG", "", ""),
+        (despedida / "colom.jpg", "COLÔMBIA", "Grand Prix Cali"),
+        (despedida / "colombia.jpg", "CALI, COLÔMBIA", "um novo desafio começa"),
         (fontes / "cali-skyline.jpg", "CALI, COLÔMBIA", "um novo desafio começa"),
         (fontes / "cali-centro.jpg", "RUMO A CALI", "a torcida vai com você"),
-        (fontes / "cali-cristo-rey.jpg", "YURI COSTA", "força, foco e fé"),
         (treino / "acao_t72.0.jpg", "TREINO E CAMINHO", "cada passada conta"),
         (prova / "IMG_5911.jpg", "VAI, YURI!", "o Brasil está na torcida"),
     ]
     for i, (foto, titulo, subtitulo) in enumerate(cenas, 1):
         quadro(foto, titulo, subtitulo).save(OUT / f"{i:02d}.jpg", quality=94)
-    print(f"{len(cenas)} quadros criados em {OUT}")
+    finais = [
+        (convocacao / "heroi_yuri.jpg", "SONHAR", "nunca desistir"),
+        (treino / "acao_t72.0.jpg", "", ""),
+        (treino / "acao_t72.6.jpg", "", ""),
+        (treino / "IMG_5911.jpg", "", ""),
+        (internacional / "IMG_6077.jpg", "", ""),
+        (internacional / "IMG_6078.jpg", "RUMO A CALI", "Yuri, o Brasil está com você"),
+    ]
+    for i, (foto, titulo, subtitulo) in enumerate(finais, 1):
+        quadro(foto, titulo, subtitulo, linha=False).save(OUT_FINAL / f"{i:02d}.jpg", quality=94)
+    print(f"{len(cenas)} quadros de abertura criados em {OUT}")
+    print(f"{len(finais)} quadros de encerramento criados em {OUT_FINAL}")
 
 
 if __name__ == "__main__":
