@@ -1,0 +1,28 @@
+{
+  "slug": "2026-09-17-cali",
+  "evento": "CALI · COLÔMBIA",
+  "local": "CALI · COLÔMBIA · 17.09.2026",
+  "data": "2026-09-17",
+  "src": "midia/2026-09-17-cali",
+  "fonte_dados": "Resultado oficial — print resultado-oficial.jpg (enviado pelo Danilo 18/09/2026)",
+  "atleta": {
+    "nome": "YURI COSTA",
+    "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
+    "handle": "@yuri_caball",
+    "peito": "630",
+    "classe": "T72 · FRAME RUNNING"
+  },
+  "provas": [
+    {
+      "prova": "100 METROS · T72 (a confirmar)",
+      "curto": "100m",
+      "tempo": "14.79",
+      "posicao": "1º LUGAR",
+      "adversarios": [
+        {"peito": "177", "nome": "Michal Nowosadowski (a confirmar)", "pais": "Poland", "tempo": "24.49"},
+        {"peito": "175", "nome": "Bartosz Wolos", "pais": "Poland", "tempo": "24.55"}
+      ],
+      "nota": "Anterior 100m: 15.28 (recorde Sub20, 07/08). 14.79 pode ser novo recorde — confirmar distância e homologação com o Danilo."
+    }
+  ]
+}
