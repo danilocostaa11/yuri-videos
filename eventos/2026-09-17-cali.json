@@ -4,6 +4,9 @@
   "local": "CALI · COLÔMBIA · 17.09.2026",
   "data": "2026-09-17",
   "src": "midia/2026-09-17-cali",
+  "foto": "midia/2026-09-17-cali/heroi_cali.jpg",
+  "fotos_4k": "midia/2026-09-17-cali/4k/cali_01_4k.jpg .. cali_11_4k.jpg (disco, fora do Git)",
+  "video_bastidor": "midia/2026-09-17-cali/cali-bastidor-original.mp4 (32s 848x480, disco, fora do Git)",
   "fonte_dados": "Resultado oficial — print resultado-oficial.jpg (enviado pelo Danilo 18/09/2026)",
   "atleta": {
     "nome": "YURI COSTA",
