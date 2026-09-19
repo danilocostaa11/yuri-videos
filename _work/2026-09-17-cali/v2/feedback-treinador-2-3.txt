@@ -1,0 +1,15 @@
+# Feedback do treinador do Yuri — áudios 2 e 3 (recebidos 19/09/2026)
+# Transcrição via faster-whisper (modelo base, pt-BR).
+
+## Áudio 2 — audio_15811ba3411a.m4a (~9s)
+[0.0-6.1] tipo, pega um pouco do início dele no início da prova e já [vai pra] chegada
+[6.1-8.6] entendeu
+
+## Áudio 3 — audio_db7f8feed7fd.m4a (~21s)
+[0.0-5.8] Beleza. [...] É tipo só fazer uns cortes rápidos, né?
+[5.8-11.6] Então, eu vou pegar o recorte da primeira parte, ele no bloco de saída, né?
+[11.6-18.8] Na parte dos blocos de saída, depois um pouquinho, faz um recorte da corrida, deles
+[18.8-21.4] chegando, e acho que fica melhor.
+
+# Interpretação (3 áudios convergentes): cortes rápidos — bloco de saída/largada
+# (flash) + corrida + chegadas. Nada de meio parado. Aplicado no reel v6.
