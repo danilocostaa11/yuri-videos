@@ -1,0 +1,15 @@
+#!/bin/sh
+# Barra arquivo >= 90 MB: o GitHub recusa acima de 100 MB e o push quebraria.
+# Ver AGENTS.md → Versionamento. Ativar no clone: git config core.hooksPath .githooks
+limite=$((90 * 1024 * 1024))
+falhou=0
+git diff --cached --name-only --diff-filter=AM -z | while IFS= read -r -d '' f; do
+  [ -f "$f" ] || continue
+  tam=$(wc -c < "$f" | tr -d ' ')
+  if [ "$tam" -ge "$limite" ]; then
+    echo "ERRO: $f tem $((tam / 1048576)) MB (limite 90 MB)." >&2
+    echo "  Gere uma cópia H.264 1080p e liste o original no .gitignore." >&2
+    exit 1
+  fi
+done || falhou=1
+exit $falhou

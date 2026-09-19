@@ -1,47 +1,43 @@
 # ---------------------------------------------------------------------------
-# O que NÃO entra no histórico
+# O que entra e o que não entra no histórico
 #
-# Este repo é a fábrica de conteúdo, não o arquivo de mídia. O material bruto
-# de cada prova (4K, HEVC, .MOV de iPhone) passa de 2 GB e o Git não lida bem
-# com binário grande: cada versão vira uma cópia inteira no histórico, o clone
-# fica inviável e o GitHub recusa arquivo acima de 100 MB.
+# Regra (a partir de 19/09/2026): TODA a mídia de uma prova em midia/<slug>/
+# entra no Git — fotos (.jpg/.png), 4K, _bruto/ e vídeos — desde que cada
+# arquivo tenha menos de 90 MB. O GitHub recusa arquivo acima de 100 MB, e o
+# hook .githooks/pre-commit barra o commit antes disso.
 #
-# Regra prática: versiona-se o que gera a peça (código, ficha, texto, fonte) e
-# a peça final leve. O bruto fica no disco e no backup, fora do Git.
+# Vídeo acima de 90 MB (tipicamente .MOV 4K HEVC do iPhone): gerar uma cópia
+# H.264 1080p que caiba, versionar a cópia e listar o original abaixo, na
+# seção "originais grandes". Detalhes em AGENTS.md → Versionamento.
 # ---------------------------------------------------------------------------
 
-# Mídia bruta das provas — a maior parte do peso do projeto.
-#
-# Exceção: as fotos que as fichas de evento apontam na chave "foto" entram no
-# repo, senão `python3 -m yuri.build` não roda num clone limpo. São ~22 MB
-# contra os 2,2 GB do acervo. Ao criar uma prova nova, libere aqui a foto que
-# a ficha usa — `git add -f midia/<slug>/<foto>.jpg` também resolve.
-midia/**
-!midia/*/
-
-!midia/2026-08-07-meeting-sp/IMG_0250.jpg
-!midia/2026-08-07-meeting-sp/IMG_5911.jpg
-!midia/2026-08-07-meeting-sp/IMG_5912.jpg
-!midia/2026-08-07-meeting-sp/acao_t71.4.jpg
-!midia/2026-08-07-meeting-sp/acao_t72.0.jpg
-!midia/2026-08-07-meeting-sp/acao_t72.6.jpg
-!midia/2026-08-07-meeting-sp/acao_t73.2.jpg
-!midia/2026-08-13-loterias-caixa-internacional/IMG_6076.jpg
-!midia/2026-08-13-loterias-caixa-internacional/IMG_6077.jpg
-!midia/2026-08-13-loterias-caixa-internacional/IMG_6078.jpg
-!midia/2026-08-13-loterias-caixa-internacional/heroi_yuri.jpg
-!midia/2026-cali-convocacao/IMG_6077.jpg
-!midia/2026-cali-convocacao/heroi_yuri.jpg
-
-# Vídeo em qualquer lugar: reels, clipes e gravações de tela
+# Vídeo fora de midia/: reels renderizados, clipes e gravações de tela são
+# re-geráveis pelo toolkit e cada re-render viraria uma cópia inteira.
 *.mp4
 *.mov
 *.MOV
 *.MP4
 *.m4v
 *.gif
+!midia/**/*.mp4
+!midia/**/*.MP4
+!midia/**/*.mov
+!midia/**/*.MOV
+!midia/**/*.m4v
 
-# Foto original de câmera/iPhone — pesada e não editável pelo toolkit
+# Intermediários de render dentro de midia/ (re-geráveis)
+midia/*/_reel/
+
+# Originais grandes (> 90 MB) — ficam só no disco/backup. A cópia leve, quando
+# existir, é versionada ao lado.
+midia/2026-08-07-meeting-sp/_bruto/IMG_0261.MOV
+midia/2026-08-13-loterias-caixa-internacional/IMG_6073.MOV
+midia/2026-08-13-loterias-caixa-internacional/IMG_6074.MOV
+midia/2026-08-13-loterias-caixa-internacional/IMG_6075.MOV
+midia/2026-08-13-loterias-caixa-internacional/ScreenRecording_*
+midia/2026-cali-despedida/joca.MOV
+
+# Foto original de câmera/iPhone — converter para .jpg e versionar o .jpg
 *.heic
 *.HEIC
 *.dng
@@ -57,7 +53,6 @@ poster/cutouts/
 
 # Peças superadas, guardadas para comparação visual
 **/_superado-*/
-**/_bruto/
 
 # macOS e Python
 .DS_Store
@@ -65,3 +60,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Música de terceiro baixada como referência — nunca versionar (CLAUDE.md, regra 6)
+midia/**/*youtube*

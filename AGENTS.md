@@ -71,14 +71,29 @@ assets/fonts/   fontes vendorizadas
 
 ## Versionamento
 
-O repo guarda o que **gera** a peça — toolkit, ficha, texto, fonte — e a peça
-final leve. O acervo bruto de cada prova (2,2 GB em 4K, `.MOV` e `_bruto/`)
-fica fora: o Git guarda cada versão de um binário por inteiro e o GitHub
-recusa arquivo acima de 100 MB. Com isso o clone fica em ~150 MB.
+Desde 19/09/2026, **toda a mídia de uma prova entra no Git**: fotos, versões
+4K, `_bruto/` e vídeos em `midia/<slug>/`. "Salvar no repo" significa isto —
+não só a foto da ficha.
 
-A exceção são as fotos que as fichas apontam na chave `foto` — essas entram,
-senão o build não roda num clone limpo. Ao criar uma prova nova, libere a foto
-usada em `.gitignore` ou rode `git add -f midia/<slug>/<foto>.jpg`.
+Ao receber mídia de uma prova:
+
+1. Fotos: tudo em `.jpg`/`.png`. HEIC/DNG → converter para `.jpg` (o original
+   HEIC continua ignorado).
+2. Vídeos: entram se tiverem **menos de 90 MB** (o GitHub recusa > 100 MB).
+   Acima disso, gerar uma cópia H.264 1080p que caiba
+   (`nice -n 10 ffmpeg -threads 4 -i orig.MOV -vf scale=-2:1920 -c:v libx264
+   -crf 23 -c:a aac <nome>_1080.mp4`), versionar a cópia e acrescentar o
+   original na seção "originais grandes" do `.gitignore`.
+3. `git add midia/<slug>` — sem `-f`; o `.gitignore` já libera.
+4. Depois do push, conferir com `git ls-files midia/<slug>` e reportar a
+   lista. Não dizer "salvo" sem essa conferência.
+
+Continuam fora: vídeos fora de `midia/` (reels renderizados em `saidas/` são
+re-geráveis), intermediários `midia/*/_reel/`, `_superado-*/` e HEIC/DNG.
+
+O hook `.githooks/pre-commit` barra qualquer arquivo ≥ 90 MB. Ele só roda se
+o clone estiver configurado — em cada máquina nova, rodar uma vez:
+`git config core.hooksPath .githooks`.
 
 ## Convenções
 
