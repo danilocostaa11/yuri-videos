@@ -1,0 +1,11 @@
+# Feedback do treinador do Yuri — áudio 23s (recebido 19/09/2026)
+# Transcrição via faster-whisper (modelo base, pt-BR). Início (0-7s) com fala
+# informal entrecortada; o recado acionável está em 7-23s.
+
+[7.0-17.0] É, fica legal, tipo, no vídeo você conseguir cortar algumas partes
+só, tipo, fazer só as chegadas.
+[17.0-23.0] Fica mais legal, mais chamativa, assim, tipo, só pegando as chegadas.
+
+# Interpretação: encurtar o reel, cortar o meio (pista vazia/planos distantes),
+# manter só os momentos de chegada. Aplicado no reel v6 (largada flash 3s +
+# chegada do Yuri 7s + chegada dos demais 4s + freeze CTA).
