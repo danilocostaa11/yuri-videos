@@ -49,7 +49,7 @@ ct(1210, "YURI COSTA", f_small, YEL)
 # barra verde-amarela
 d.rectangle([140, 1330, W - 140, 1342], fill=GRN)
 d.rectangle([140, 1342, W - 140, 1350], fill=YEL)
-ct(1390, "RUMO A LOS ANGELES 2028", f_small, WHT)
+ct(1390, "O BRASIL NO TOPO", f_small, WHT)
 ct(1700, "@YURI_CABALL", f_mid, YEL)
 
 img.save("/docker/hermes/projetos/yuri/yuri-videos/_work/2026-09-17-cali/v2/capa-vitoria.png")
