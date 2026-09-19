@@ -45,7 +45,7 @@ ct(150, "CALI  •  COLÔMBIA", f_small, YEL)
 ct(230, "OURO NOS 100M", f_big, WHT)
 ct(370, "FRAME RUNNING T72", f_mid, YEL)
 ct(880, "14.79", f_num, WHT)
-ct(1210, "YURI COSTA  •  PEITO 630", f_small, YEL)
+ct(1210, "YURI COSTA", f_small, YEL)
 # barra verde-amarela
 d.rectangle([140, 1330, W - 140, 1342], fill=GRN)
 d.rectangle([140, 1342, W - 140, 1350], fill=YEL)

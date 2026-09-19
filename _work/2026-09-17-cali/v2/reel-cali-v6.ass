@@ -13,7 +13,7 @@ Style: CTA,Inter,72,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,-1,0,0,0,100,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:02.20,0:00:04.80,Mid,,0,0,0,,YURI COSTA\N{\c&H00DFFF&}PEITO 630
+Dialogue: 0,0:00:02.20,0:00:04.80,Mid,,0,0,0,,YURI COSTA
 Dialogue: 0,0:00:05.20,0:00:07.30,Mid,,0,0,0,,100M FRAME RUNNING\N{\c&H00DFFF&}CALI — COLÔMBIA
 Dialogue: 0,0:00:07.50,0:00:11.80,Num,,0,0,0,,{\c&H00DFFF&}14.79\N{\c&HFFFFFF&}OURO NOS 100M
 Dialogue: 0,0:00:12.00,0:00:18.30,CTA,,0,0,0,,{\c&H00DFFF&}SALVE + COMPARTILHE\N{\c&HFFFFFF&}SIGA @yuri_caball
