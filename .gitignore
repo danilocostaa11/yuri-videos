@@ -25,6 +25,10 @@
 !midia/**/*.MOV
 !midia/**/*.m4v
 
+# Peça final entregue: os reels prontos em saidas/<slug>/reels/ entram (são o
+# produto, e leves). O hook .githooks/pre-commit barra qualquer um >= 90 MB.
+!saidas/*/reels/*.mp4
+
 # Intermediários de render dentro de midia/ (re-geráveis)
 midia/*/_reel/
 
