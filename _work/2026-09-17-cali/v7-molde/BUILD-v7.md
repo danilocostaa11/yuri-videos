@@ -17,8 +17,16 @@ Header fixo topo: CALI · COLÔMBIA — FRAME RUNNING T72 (estilo transmissão).
 
 ## QA
 - OCR por bandas: header TOPO em 100% dos frames, beats ALTO, números MEIO, SAFE-BOT (<1620px) vazio ✅
-- Visão (vision_analyze/Gemini) FORA do ar (403/503) no build — QA visual humano pendente
+- QA visual (Gemini 2.5 Flash): textos 100% legíveis, 14.79 aprovado ✅
+- Nitidez: baixa nos vídeos inseridos — **teto da fonte** (848×480/384 comprimida do Telegram;
+  full-bleed 9:16 = recorte 270×480 → upscale 4x). Só resolve com o arquivo original da câmera.
 - Reprovações: nenhuma (15.28 / "peito 630" / LA ausentes ✅)
+
+## Ajuste pós-QA (rodada 2)
+- Cortes de dia refeitos em full-bleed (sem fundo borrado) nos momentos mais nítidos por cena
+  (var-Laplaciano): t=2.5 correndo, 12.5 bike, 21.5 duas bikes (recorte x=428 — central cortava
+  os atletas), 28.5 cones — todos do cali-bastidor-original.mp4, +unsharp.
+- 21.5 tinha os atletas na borda do recorte central; x=428 escolhido por QA Gemini.
 
 ## Bug encontrado e corrigido
 Style ASS Header/Beat ficaram com Alignment=6 (meio-direita) por contagem errada de campos —
