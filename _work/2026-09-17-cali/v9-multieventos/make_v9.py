@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reel v9 — Ângulo 'A Máquina e a Pista' (Multi-eventos: SP, Loterias Caixa e Cali)
 Design X Squad (janela 4:5 + véu escuro + filete verde/dourado) + ritmo do v7-molde (10.07s).
+Destaque factual: Recorde das Américas nos 400 metros T72 em Cali (1:02.51).
 
 Fontes:
 - close_heroi.jpg (Loterias Caixa / foco esportivo no atleta)
@@ -28,7 +29,7 @@ INK = (8, 12, 20)
 FONT = "/docker/hermes/projetos/yuri/yuri-videos/assets/fonts/yuri_bold.ttf"
 AUDIO = "/docker/hermes/projetos/yuri/yuri-videos/_work/2026-09-17-cali/v7-molde/musica_cali_v7.wav"
 
-HEADER = "FRAME RUNNING T72 · BRASIL 🇧🇷"
+HEADER = "FRAME RUNNING T72 · BRASIL"
 
 
 def ImageFont(path, tam):
@@ -51,9 +52,6 @@ def tela(src, zoom=1.0):
 
     # janela 4:5
     win = im.copy()
-    win_w = int(W * zoom)
-    win_h = int(win_w * (WIN_H / W))
-    # resize preserving aspect ratio to cover (W, WIN_H)
     scale = max(W / win.width, WIN_H / win.height) * zoom
     new_w, new_h = int(win.width * scale), int(win.height * scale)
     win = win.resize((new_w, new_h), Image.Resampling.LANCZOS)
@@ -92,8 +90,12 @@ def card(src, name, linha=None, numero=None, sub=None, cta=False, zoom=1.0):
     # header fixo
     sombra_texto(d, (W // 2, 150), HEADER, ImageFont(FONT, 42), GOLD2, stroke=6)
     if numero:
-        f = ImageFont(FONT, 300 if len(numero) <= 2 else 190)
-        sombra_texto(d, (W // 2, 820), numero, f, WHITE, stroke=14)
+        if len(numero) <= 2:
+            f = ImageFont(FONT, 300)
+            sombra_texto(d, (W // 2, 820), numero, f, WHITE, stroke=14)
+        else:
+            f = ImageFont(FONT, 180)
+            sombra_texto(d, (W // 2, 940), numero, f, WHITE, stroke=14)
     if linha:
         f = fit_font(linha, 64, W - 140)
         sombra_texto(d, (W // 2, 1430), linha, f, WHITE, stroke=10)
@@ -120,38 +122,44 @@ for n in "54321":
 CARDS += [
     ("acao_chegada.jpg",  "c3", 1.20, "NENHUMA FOLGA NA PASSADA.", None, None, False, 1.04),
     ("acao_chegada.jpg",  "c4", 1.60, "SPRINT ATÉ O FIM.", None, None, False, 1.08),
-    ("trio_campeoes.jpg", "c5", 1.40, None, "14.79", "OURO INTERNACIONAL", False, 1.02),
+    ("trio_campeoes.jpg", "c5", 1.50, "CALI · COLÔMBIA", "1:02.51", "RECORDISTA DAS AMÉRICAS · 400M T72", False, 1.02),
     ("close_heroi.jpg",   "c6", 1.10, "YURI DONADELLI · BRASIL", None, None, False, 1.05),
-    ("trio_campeoes.jpg", "c7", 1.55, "O BRASIL NO TOPO.", None, None, True, 1.08),
+    ("trio_campeoes.jpg", "c7", 1.45, "O BRASIL NO TOPO.", None, None, True, 1.08),
 ]
 
-clips = []
-print(f"Renderizando {len(CARDS)} cards...")
-for src, name, dur, linha, numero, sub, cta, zoom in CARDS:
-    card(src, name, linha, numero, sub, cta, zoom)
-    out = os.path.join(OUT, name + ".mp4")
-    nfr = round(dur * 30)
-    z = 1 + (zoom - 1)
-    fc = (f"zoompan=z='min({z + 0.04:.3f},{z:.3f}+0.0004*on)':x='iw/2-(iw/zoom/2)':"
-          f"y='ih/2-(ih/zoom/2)':d={nfr}:s=1080x1920:fps=30,format=yuv420p")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i",
-                    os.path.join(OUT, name + ".png"), "-vf", fc,
-                    "-frames:v", str(nfr), "-r", "30", "-an",
-                    "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18", out], check=True)
-    clips.append(out)
 
-lst = os.path.join(OUT, "lista.txt")
-with open(lst, "w") as f:
-    for c in clips:
-        f.write(f"file '{c}'\n")
+def build():
+    clips = []
+    print(f"Renderizando {len(CARDS)} cards...")
+    for src, name, dur, linha, numero, sub, cta, zoom in CARDS:
+        card(src, name, linha, numero, sub, cta, zoom)
+        out = os.path.join(OUT, name + ".mp4")
+        nfr = round(dur * 30)
+        z = 1 + (zoom - 1)
+        fc = (f"zoompan=z='min({z + 0.04:.3f},{z:.3f}+0.0004*on)':x='iw/2-(iw/zoom/2)':"
+              f"y='ih/2-(ih/zoom/2)':d={nfr}:s=1080x1920:fps=30,format=yuv420p")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i",
+                        os.path.join(OUT, name + ".png"), "-vf", fc,
+                        "-frames:v", str(nfr), "-r", "30", "-an",
+                        "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18", out], check=True)
+        clips.append(out)
 
-raw = os.path.join(BASE, "v9-nolegenda.mp4")
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
-                "-i", lst, "-c", "copy", raw], check=True)
+    lst = os.path.join(OUT, "lista.txt")
+    with open(lst, "w") as f:
+        for c in clips:
+            f.write(f"file '{c}'\n")
 
-final_mp4 = os.path.join(BASE, "reel-yuri-v9-maquina-pista.mp4")
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-i", AUDIO,
-                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                "-shortest", final_mp4], check=True)
+    raw = os.path.join(BASE, "v9-nolegenda.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
+                    "-i", lst, "-c", "copy", raw], check=True)
 
-print(f"Reel v9 montado com sucesso: {final_mp4}")
+    final_mp4 = os.path.join(BASE, "reel-yuri-v9-maquina-pista.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-i", AUDIO,
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-shortest", final_mp4], check=True)
+
+    print(f"Reel v9 montado com sucesso: {final_mp4}")
+
+
+if __name__ == "__main__":
+    build()
