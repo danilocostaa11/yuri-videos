@@ -51,6 +51,7 @@ Não há suíte de testes: a validação é **visual e factual**.
 | Um layout novo (tipo de card / estilo de pôster) | `yuri/pecas.py` |
 | Como o CLI monta e salva | `yuri/build.py` |
 | Cadência e sequência de publicação | `calendario/PLANO.md` |
+| Cortes, ritmo e transições de um reel novo | `ESTRUTURA-REEL.md` (molde aprovado) |
 
 Criar prova nova = copiar uma ficha de `eventos/`, trocar os dados e apontar
 `src` para a nova pasta em `midia/`. Não duplicar código de peça.

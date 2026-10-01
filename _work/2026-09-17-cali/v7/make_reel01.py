@@ -23,6 +23,7 @@ Uso: python3 _work/2026-09-17-cali/v7/make_reel01.py
 import os
 import subprocess
 import sys
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -220,12 +221,18 @@ def cartela_final():
 def main():
     veu = veu_png()
     segs = [render_trecho(*t, veu) for t in TRECHOS]
-    lista = os.path.join(TMP, "concat.txt")
-    with open(lista, "w") as fh:
-        for s in segs:
-            fh.write(f"file '{s}'\n")
+    # A lista leva só o nome do trecho: o concat resolve relativo à pasta da
+    # lista e, sem "-safe 0", recusa qualquer caminho que saia dela.
+    raiz_tmp = Path(TMP).resolve()
+    linhas = []
+    for s in segs:
+        if Path(s).resolve().parent != raiz_tmp:
+            raise ValueError(f"trecho fora de {TMP}: {s}")
+        linhas.append(f"file '{Path(s).name}'\n")
+    lista = raiz_tmp / "concat.txt"
+    lista.write_text("".join(linhas))
     base = os.path.join(TMP, "base.mp4")
-    subprocess.run(FF + ["-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", base], check=True)
+    subprocess.run(FF + ["-f", "concat", "-i", lista, "-c", "copy", base], check=True)
 
     # linha do tempo em quadros
     ini = {}
