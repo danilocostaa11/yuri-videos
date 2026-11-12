@@ -21,7 +21,8 @@ Placar mostra **T71 — JII**; título do Danilo diz T72 (série T71/T72 do Fram
 | `placar-100m-t71-14.49.jpg` | **Placar oficial com o 14.49** (prova documental do recorde) |
 | `yuri-thumbs-up-frame-runner.jpg` | Yuri de colete vermelho "Galapago CAPITAL", polegar pra cima ao lado do frame verde |
 | `torcida-grupo-1/2/3.jpg` | Família/torcida com camisetas **VAI YURI / TORCIDA YURI COSTA** (as camisetas do nosso projeto!) |
-| `foto-extra-1..5.jpg` | Baleiras de contexto do evento (a identificar) |
+| `torcida-grupo-4-coroa-camiseta.jpg` | ⭐ Melhor registro da **camiseta com a COROA** "TORCIDA YURI COSTA" (cores Brasil) em uso — referência de como a arte ficou vestida |
+| `foto-extra-1/2/3/5.jpg` | Baleiras de contexto do evento (a identificar) |
 
 ## 🎬 Vídeos (8)
 
