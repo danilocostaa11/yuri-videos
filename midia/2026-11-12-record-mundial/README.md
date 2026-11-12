@@ -14,10 +14,15 @@
 
 Placar mostra **T71 — JII**; título do Danilo diz T72 (série T71/T72 do Frame Running).
 
-## 📸 Fotos (10)
+## 📸 Fotos (12)
+
+## 🏆 Contexto do evento
+
+**CAMPEONATO BRASILEIRO** (banner oficial "BRASIL PARALÍMPICO" no pódio — foto `podio-campeonato-brasileiro-ouro.jpg`).
 
 | Arquivo | Conteúdo |
 |---------|----------|
+| `podio-campeonato-brasileiro-ouro.jpg` | ⭐ **Pódio do Brasileiro: Yuri CENTRO com OURO** (prata/bronze ao lado), banner "CAMPEONATO BRASILEIRO / BRASIL PARALÍMPICO" |
 | `placar-100m-t71-14.49.jpg` | **Placar oficial com o 14.49** (prova documental do recorde) |
 | `yuri-thumbs-up-frame-runner.jpg` | Yuri de colete vermelho "Galapago CAPITAL", polegar pra cima ao lado do frame verde |
 | `torcida-grupo-1/2/3.jpg` | Família/torcida com camisetas **VAI YURI / TORCIDA YURI COSTA** (as camisetas do nosso projeto!) |
