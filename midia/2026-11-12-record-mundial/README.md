@@ -14,7 +14,7 @@
 
 Placar mostra **T71 — JII**; título do Danilo diz T72 (série T71/T72 do Frame Running).
 
-## 📸 Fotos (12)
+## 📸 Fotos (13)
 
 ## 🏆 Contexto do evento
 
@@ -27,7 +27,8 @@ Placar mostra **T71 — JII**; título do Danilo diz T72 (série T71/T72 do Fram
 | `yuri-thumbs-up-frame-runner.jpg` | Yuri de colete vermelho "Galapago CAPITAL", polegar pra cima ao lado do frame verde |
 | `torcida-grupo-1/2/3.jpg` | Família/torcida com camisetas **VAI YURI / TORCIDA YURI COSTA** (as camisetas do nosso projeto!) |
 | `torcida-grupo-4-coroa-camiseta.jpg` | ⭐ Melhor registro da **camiseta com a COROA** "TORCIDA YURI COSTA" (cores Brasil) em uso — referência de como a arte ficou vestida |
-| `foto-extra-1/2/3/5.jpg` | Baleiras de contexto do evento (a identificar) |
+| `podio-campeonato-brasileiro-ouro-2.jpg` | 2º registro do pódio: Yuri CENTRO com OURO, cumprimenta o vice, banner Loterias CAIXA |
+| `foto-extra-1/2/5.jpg` | Baleiras de contexto do evento (a identificar) |
 
 ## 🎬 Vídeos (8)
 
