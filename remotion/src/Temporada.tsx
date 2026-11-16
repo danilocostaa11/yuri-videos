@@ -17,7 +17,7 @@ const Capa: React.FC<{dur: number}> = ({dur}) => {
   return (
     <AbsoluteFill style={{background: INK}}>
       <AbsoluteFill style={{overflow: 'hidden'}}>
-        <Img src={staticFile('podio.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%',
+        <Img src={staticFile('capa_podio.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 20%',
           transform: `scale(${s})`, transformOrigin: '50% 30%'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(4,18,10,.75) 0%, rgba(4,18,10,0) 22%, rgba(4,18,10,0) 42%, rgba(4,18,10,.92) 66%, #04120A 100%)'}} />
