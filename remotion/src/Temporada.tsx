@@ -222,11 +222,11 @@ export const Temporada: React.FC = () => {
         <Sequence {...s('capa')}><Capa dur={60} /></Sequence>
         <Sequence {...s('perg')}><Cut><Pergunta /></Cut></Sequence>
         <Sequence {...s('e1')}><Cut><Etapa dur={90} foto="etapa_meeting.jpg" n="01" quando="AGO" onde="MEETING SP"
-          titulo={['OURO E', 'RECORDE BRASILEIRO']} marca="400M · 1:04.37" ox={45} oy={55} pos="40% 60%" /></Cut></Sequence>
+          titulo={['OURO E', 'RECORDE SUB20']} marca="100M · 15.28" ox={45} oy={55} pos="40% 60%" /></Cut></Sequence>
         <Sequence {...s('e2')}><Cut><Etapa dur={90} foto="etapa_circuito.jpg" n="02" quando="AGO" onde="CIRCUITO INTERNACIONAL"
-          titulo={['DOIS OUROS.', 'RECORDE DE NOVO.']} marca="400M · 1:02.83" ox={50} oy={45} /></Cut></Sequence>
+          titulo={['OURO NO', 'INTERNACIONAL']} marca="100M · 14.75" ox={50} oy={45} /></Cut></Sequence>
         <Sequence {...s('e3')}><Cut><Etapa dur={90} foto="etapa_cali.jpg" n="03" quando="SET" onde="CALI, COLÔMBIA"
-          titulo={['OURO E RECORDE', 'DAS AMÉRICAS']} marca="400M · 1:02.51" ox={50} oy={45} /></Cut></Sequence>
+          titulo={['OURO COM A', 'CAMISA DO BRASIL']} marca="100M · 14.79" ox={50} oy={45} /></Cut></Sequence>
         <Sequence {...s('ponte')}><Cut><Ponte /></Cut></Sequence>
         <Sequence {...s('corrida')}><Cut>
           <Race fast={60} slow={126} fastFrom={150} slowFrom={300} caption={false} />

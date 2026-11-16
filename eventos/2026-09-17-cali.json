@@ -7,7 +7,7 @@
   "foto": "midia/2026-09-17-cali/heroi_cali.jpg",
   "fotos_4k": "midia/2026-09-17-cali/4k/cali_01_4k.jpg .. cali_11_4k.jpg (disco, fora do Git)",
   "video_bastidor": "midia/2026-09-17-cali/cali-bastidor-original.mp4 (32s 848x480, disco, fora do Git)",
-  "fonte_dados": "Resultado oficial — print resultado-oficial.jpg (enviado pelo Danilo 18/09/2026)",
+  "fonte_dados": "Resultado oficial — print resultado-oficial.jpg (enviado pelo Danilo 18/09/2026) | CONFIRMAÇÃO 16/11/2026 (Danilo): a prova do print é a dos 100m T72.",
   "atleta": {
     "nome": "YURI COSTA",
     "nome_completo": "Yuri Eduardo Cabral Donadelli da Costa",
@@ -17,15 +17,25 @@
   },
   "provas": [
     {
-      "prova": "100 METROS · T72 (a confirmar)",
+      "prova": "100 METROS · T72",
       "curto": "100m",
       "tempo": "14.79",
       "posicao": "1º LUGAR",
       "adversarios": [
-        {"peito": "177", "nome": "Michal Nowosadowski (a confirmar)", "pais": "Poland", "tempo": "24.49"},
-        {"peito": "175", "nome": "Bartosz Wolos", "pais": "Poland", "tempo": "24.55"}
+        {
+          "peito": "177",
+          "nome": "Michal Nowosadowski (a confirmar)",
+          "pais": "Poland",
+          "tempo": "24.49"
+        },
+        {
+          "peito": "175",
+          "nome": "Bartosz Wolos",
+          "pais": "Poland",
+          "tempo": "24.55"
+        }
       ],
-      "nota": "Anterior 100m: 15.28 (recorde Sub20, 07/08). 14.79 pode ser novo recorde — confirmar distância e homologação com o Danilo."
+      "nota": "Distância confirmada pelo Danilo em 16/11/2026: 100m. 14.79, 1º lugar."
     }
   ]
 }
