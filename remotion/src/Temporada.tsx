@@ -22,7 +22,7 @@ const Capa: React.FC<{dur: number}> = ({dur}) => {
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(4,18,10,.75) 0%, rgba(4,18,10,0) 22%, rgba(4,18,10,0) 42%, rgba(4,18,10,.92) 66%, #04120A 100%)'}} />
       <div style={{position: 'absolute', left: 72, right: 72, top: 110, display: 'flex', justifyContent: 'space-between', ...I, fontSize: 26, letterSpacing: 5, color: '#fff'}}>
-        <span>YURI COSTA</span><span style={{color: YEL}}>@yuri_caball</span>
+        <span>YURI COSTA</span><span style={{color: YEL}}>@yuri_costa_t72</span>
       </div>
       <div style={{position: 'absolute', left: 72, right: 72, top: 1080}}>
         <div style={{display: 'flex', gap: 0, height: 12, width: 300, borderRadius: 6, overflow: 'hidden', marginBottom: 26}}>
@@ -198,7 +198,7 @@ const Fim: React.FC<{dur: number}> = ({dur}) => (
     <Box top={980}>
       <Kicker t="OBRIGADO, TORCIDA" />
       <Lines lines={[{t: 'ISSO É SÓ', size: 160}, {t: 'O COMEÇO.', c: YEL, size: 160}]} />
-      <div style={{...I, fontSize: 32, color: '#fff', marginTop: 26}}>@yuri_caball · 100M T72 · 14.49 · RECORDE MUNDIAL</div>
+      <div style={{...I, fontSize: 32, color: '#fff', marginTop: 26}}>@yuri_costa_t72 · 100M T72 · 14.49 · RECORDE MUNDIAL</div>
     </Box>
   </AbsoluteFill>
 );
@@ -226,7 +226,7 @@ export const Temporada: React.FC = () => {
         <Sequence {...s('e2')}><Cut><Etapa dur={90} foto="etapa_circuito.jpg" n="02" quando="AGO" onde="CIRCUITO INTERNACIONAL"
           titulo={['DOIS OUROS.', 'RECORDE DE NOVO.']} marca="400M · 1:02.83" ox={50} oy={45} /></Cut></Sequence>
         <Sequence {...s('e3')}><Cut><Etapa dur={90} foto="etapa_cali.jpg" n="03" quando="SET" onde="CALI, COLÔMBIA"
-          titulo={['OURO COM A', 'CAMISA DO BRASIL']} marca="100M · 14.79" ox={50} oy={45} /></Cut></Sequence>
+          titulo={['OURO E RECORDE', 'DAS AMÉRICAS']} marca="400M · 1:02.51" ox={50} oy={45} /></Cut></Sequence>
         <Sequence {...s('ponte')}><Cut><Ponte /></Cut></Sequence>
         <Sequence {...s('corrida')}><Cut>
           <Race fast={60} slow={126} fastFrom={150} slowFrom={300} caption={false} />

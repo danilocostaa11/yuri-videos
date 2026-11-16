@@ -31,7 +31,7 @@ Também confirmado pelo post do Comitê Paralímpico Brasileiro (collab com
 |---------|---------|
 | `reels/REEL-recorde-mundial-remotion-39s_9x16.mp4` | Reel principal (Remotion): gancho "RECORDE MUNDIAL", corrida com câmera lenta, cronômetro 14.49 + pódio, frase do Yuri, torcida, agenda de 13/11 |
 | `reels/STORY-recorde-mundial-remotion-15s_9x16.mp4` | Corte de 15s para Story |
-| `reels/REEL-temporada-ate-o-recorde-mundial-44s_9x16.mp4` | Narrativa da temporada: capa → Meeting SP (400m 1:04.37, rec. BR) → Circuito Internacional (400m 1:02.83, rec. BR) → Cali (100m 14.79, 1º) → corrida → 14.49 vs 14.61 → matéria do CPB → frase do Yuri → pódio → família |
+| `reels/REEL-temporada-ate-o-recorde-mundial-44s_9x16.mp4` | Narrativa da temporada: capa → Meeting SP (400m 1:04.37, rec. BR) → Circuito Internacional (400m 1:02.83, rec. BR) → Cali (400m 1:02.51, ouro e recorde das Américas — mesmo número da bio do Instagram; o 14.79 da ficha de Cali segue "a confirmar distância" e não é usado) → corrida → 14.49 vs 14.61 → matéria do CPB → frase do Yuri → pódio → família |
 | `posters/capa-reel-temporada-recordista-mundial_9x16.png` | Capa do reel da temporada (frame 0) |
 | `reels/REEL-medalha-v1-remotion-44s_9x16.mp4` | v1, feita antes da confirmação do recorde ("com medalha no peito"). Superada pela de cima |
 | `reels/REEL-record-14.49.mp4` | Reel de outra sessão (pipeline anterior) |

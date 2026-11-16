@@ -1,6 +1,6 @@
 # CLAUDE.md — Yuri-videos
 
-Produção de conteúdo social do atleta **Yuri Costa** (`@yuri_caball`).
+Produção de conteúdo social do atleta **Yuri Costa** (`@yuri_costa_t72`, antes `@yuri_caball`).
 Não é um projeto de software: é uma fábrica de peças gráficas e vídeo.
 Python + Pillow + ffmpeg. **Não há `package.json`, npm, Jest nem `dist/`.**
 
@@ -8,6 +8,7 @@ Python + Pillow + ffmpeg. **Não há `package.json`, npm, Jest nem `dist/`.**
 
 Yuri Eduardo Cabral Donadelli da Costa · nasc. 25/06/2007 · categoria **Sub20**
 · classe **T72 (frame running)** · clube **JR-SP** · São Paulo.
+Instagram atual: **@yuri_costa_t72** (renomeado em nov/2026; não usar mais @yuri_caball em peças novas).
 Reconhecível pelo **frame runner verde** e pelo suporte peitoral **CATAPULTA**.
 
 ## Como se produz uma prova nova

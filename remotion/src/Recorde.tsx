@@ -240,7 +240,7 @@ const Amanha: React.FC<{dur: number}> = ({dur}) => {
           <div style={{...A, fontSize: 76, color: YEL, width: 240}}>15H10</div>
           <div style={{...A, fontSize: 50, flex: 1, color: '#fff'}}>ARREMESSO DE PESO</div><div style={pill('#2A5CAA')}>F33</div>
         </div>
-        <div style={{...I, fontSize: 30, color: '#fff', marginTop: 8, ...row(2)}}>@yuri_caball</div>
+        <div style={{...I, fontSize: 30, color: '#fff', marginTop: 8, ...row(2)}}>@yuri_costa_t72</div>
       </div>
     </AbsoluteFill>
   );
