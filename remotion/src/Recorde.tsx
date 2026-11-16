@@ -4,14 +4,14 @@ import {
   useCurrentFrame, useVideoConfig, interpolate, spring, continueRender, delayRender, Easing,
 } from 'remotion';
 
-const YEL = '#FFCD04';
-const GRN = '#00A859';
-const INK = '#04120A';
-const A: React.CSSProperties = {fontFamily: 'Anton, Impact, sans-serif', lineHeight: 0.92};
-const I: React.CSSProperties = {fontFamily: 'Inter, Arial, sans-serif', fontWeight: 800};
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const YEL = '#FFCD04';
+export const GRN = '#00A859';
+export const INK = '#04120A';
+export const A: React.CSSProperties = {fontFamily: 'Anton, Impact, sans-serif', lineHeight: 0.92};
+export const I: React.CSSProperties = {fontFamily: 'Inter, Arial, sans-serif', fontWeight: 800};
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-const useFont = () => {
+export const useFont = () => {
   const [h] = useState(() => delayRender('font'));
   useEffect(() => {
     const f = new FontFace('Anton', `url(${staticFile('anton.woff2')})`);
@@ -19,19 +19,19 @@ const useFont = () => {
   }, [h]);
 };
 
-const Grade: React.FC<{children: React.ReactNode}> = ({children}) => (
+export const Grade: React.FC<{children: React.ReactNode}> = ({children}) => (
   <AbsoluteFill style={{filter: 'contrast(1.07) saturate(1.12)'}}>{children}</AbsoluteFill>
 );
 
-const Vignette: React.FC = () => (
+export const Vignette: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%)'}} />
 );
 
-const Shade: React.FC<{strong?: boolean}> = ({strong}) => (
+export const Shade: React.FC<{strong?: boolean}> = ({strong}) => (
   <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(4,18,10,.6) 0%, rgba(4,18,10,0) 16%, rgba(4,18,10,0) ${strong ? 40 : 48}%, rgba(4,18,10,.9) 76%, rgba(4,18,10,.95) 100%)`}} />
 );
 
-const Photo: React.FC<{src: string; dur: number; ox?: number; oy?: number; from?: number; to?: number; pos?: string}> =
+export const Photo: React.FC<{src: string; dur: number; ox?: number; oy?: number; from?: number; to?: number; pos?: string}> =
 ({src, dur, ox = 50, oy = 40, from = 1.04, to = 1.18, pos = '50% 40%'}) => {
   const f = useCurrentFrame();
   const s = interpolate(f, [0, dur], [from, to], {...clamp, easing: Easing.out(Easing.quad)});
@@ -44,7 +44,7 @@ const Photo: React.FC<{src: string; dur: number; ox?: number; oy?: number; from?
 };
 
 // whip-in: scene slides up fast with a flash, plus a whoosh
-const Cut: React.FC<{children: React.ReactNode; sfx?: boolean}> = ({children, sfx = true}) => {
+export const Cut: React.FC<{children: React.ReactNode; sfx?: boolean}> = ({children, sfx = true}) => {
   const f = useCurrentFrame();
   const y = interpolate(f, [0, 7], [140, 0], {...clamp, easing: Easing.out(Easing.cubic)});
   const sc = interpolate(f, [0, 9], [1.1, 1], {...clamp, easing: Easing.out(Easing.cubic)});
@@ -59,7 +59,7 @@ const Cut: React.FC<{children: React.ReactNode; sfx?: boolean}> = ({children, sf
 };
 
 // big words that slam in (scale down + shake)
-const Slam: React.FC<{t: string; at: number; size: number; c?: string}> = ({t, at, size, c = '#fff'}) => {
+export const Slam: React.FC<{t: string; at: number; size: number; c?: string}> = ({t, at, size, c = '#fff'}) => {
   const f = useCurrentFrame() - at;
   if (f < 0) return null;
   const s = interpolate(f, [0, 5], [1.9, 1], {...clamp, easing: Easing.out(Easing.back(1.4))});
@@ -71,7 +71,7 @@ const Slam: React.FC<{t: string; at: number; size: number; c?: string}> = ({t, a
   );
 };
 
-const Kicker: React.FC<{t: string; bg?: string; fg?: string; at?: number}> = ({t, bg = YEL, fg = INK, at = 0}) => {
+export const Kicker: React.FC<{t: string; bg?: string; fg?: string; at?: number}> = ({t, bg = YEL, fg = INK, at = 0}) => {
   const f = useCurrentFrame() - at;
   const w = interpolate(f, [0, 8], [0, 100], {...clamp, easing: Easing.out(Easing.cubic)});
   return (
@@ -80,7 +80,7 @@ const Kicker: React.FC<{t: string; bg?: string; fg?: string; at?: number}> = ({t
   );
 };
 
-const Lines: React.FC<{lines: {t: string; c?: string; size?: number}[]; delay?: number}> = ({lines, delay = 4}) => {
+export const Lines: React.FC<{lines: {t: string; c?: string; size?: number}[]; delay?: number}> = ({lines, delay = 4}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   return (
@@ -98,7 +98,7 @@ const Lines: React.FC<{lines: {t: string; c?: string; size?: number}[]; delay?: 
   );
 };
 
-const Box: React.FC<{top: number; children: React.ReactNode}> = ({top, children}) => (
+export const Box: React.FC<{top: number; children: React.ReactNode}> = ({top, children}) => (
   <div style={{position: 'absolute', left: 72, right: 72, top}}>{children}</div>
 );
 
@@ -109,7 +109,7 @@ const TopTag: React.FC<{right?: string}> = ({right = '12/11'}) => (
   </div>
 );
 
-const Progress: React.FC<{total: number}> = ({total}) => {
+export const Progress: React.FC<{total: number}> = ({total}) => {
   const f = useCurrentFrame();
   return <div style={{position: 'absolute', left: 0, top: 0, height: 8, width: `${(f / total) * 100}%`, background: YEL}} />;
 };
@@ -203,7 +203,7 @@ const Quote: React.FC<{dur: number}> = ({dur}) => {
   );
 };
 
-const Clip: React.FC<{src: string; start: number; dur: number; vol?: number; rate?: number}> = ({src, start, dur, vol = 1, rate = 1}) => {
+export const Clip: React.FC<{src: string; start: number; dur: number; vol?: number; rate?: number}> = ({src, start, dur, vol = 1, rate = 1}) => {
   const f = useCurrentFrame();
   const v = interpolate(f, [0, 6, dur - 6, dur], [0, vol, vol, 0], clamp);
   return <OffthreadVideo src={staticFile(src)} startFrom={start} playbackRate={rate} volume={v}
@@ -240,14 +240,14 @@ const Amanha: React.FC<{dur: number}> = ({dur}) => {
           <div style={{...A, fontSize: 76, color: YEL, width: 240}}>15H10</div>
           <div style={{...A, fontSize: 50, flex: 1, color: '#fff'}}>ARREMESSO DE PESO</div><div style={pill('#2A5CAA')}>F33</div>
         </div>
-        <div style={{...I, fontSize: 30, color: '#fff', marginTop: 8, ...row(2)}}>@yuri_caball</div>
+        <div style={{...I, fontSize: 30, color: '#fff', marginTop: 8, ...row(2)}}>@yuri_costa_t72</div>
       </div>
     </AbsoluteFill>
   );
 };
 
 // race: normal speed, then slow-mo on the final metres
-const Race: React.FC<{fast: number; slow: number; fastFrom: number; slowFrom: number; caption?: boolean}> =
+export const Race: React.FC<{fast: number; slow: number; fastFrom: number; slowFrom: number; caption?: boolean}> =
 ({fast, slow, fastFrom, slowFrom, caption = true}) => (
   <AbsoluteFill>
     <Sequence durationInFrames={fast}><Clip src="prova60.mp4" start={fastFrom} dur={fast} vol={1} rate={1.15} /></Sequence>
