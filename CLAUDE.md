@@ -37,6 +37,12 @@ Na raiz ainda existem `carrossel/ clips/ frames/ gif/ poster/ reels/` — é o
 pacote da prova de **junho/2026**, na convenção antiga, antes do toolkit.
 Não é modelo a seguir; serve de arquivo.
 
+## Vídeos animados (Remotion)
+
+Para reels com tipografia animada há um projeto Remotion em `remotion/`, com
+`package.json` próprio **só lá dentro**: a raiz continua sem npm.
+`cd remotion && npm ci && npm run render:reel`. Detalhes em `remotion/README.md`.
+
 ## Regras que não se quebram
 
 1. **Todo número vem de resultado oficial.** Anotar a origem em `fonte_dados`
