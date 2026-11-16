@@ -8,6 +8,7 @@ Projeto Remotion separado do toolkit Python (`yuri/`). O `package.json` mora
 | id | formato | duração | saída publicada |
 |----|---------|---------|-----------------|
 | `RecordeReel` | 1080×1920, 30 fps | 39s | `saidas/2026-11-12-record/reels/REEL-recorde-mundial-remotion-39s_9x16.mp4` |
+| `Temporada` | 1080×1920, 30 fps | 44s | `saidas/2026-11-12-record/reels/REEL-temporada-ate-o-recorde-mundial-44s_9x16.mp4` (capa: frame 0) |
 | `RecordeStory` | 1080×1920, 30 fps | 16s | `saidas/2026-11-12-record/reels/STORY-recorde-mundial-remotion-15s_9x16.mp4` |
 
 ## Rodar

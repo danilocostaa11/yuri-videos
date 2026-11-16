@@ -18,6 +18,7 @@ resultado de 12/11/2026 15:45, hora de confirmação 12/11/2026 16:11
 Também confirmado pelo post do Comitê Paralímpico Brasileiro (collab com
 @yuri_caball): "O RECORDE MUNDIAL É DO BRASIL!".
 
+- Matéria do CPB (cpb.org.br, 12/11/2026 19h08, "Brasileiro Loterias Caixa de atletismo: Melhor marca do ano de Wanna e recorde mundial na petra fecham 1º dia"): 14s49 supera os **14s61 do italiano Carlo Fabio Marcello Calgani** (recorde anterior). Treinador: Diego Wittner. Print em `midia/2026-11-12-record-mundial/fotos/materia-cpb-print.jpg`.
 - Classe: **T72** (resultado oficial). Algumas notas antigas citam "T71": vale o T72.
 - Frase usada nas cartelas, dita pelo Yuri na entrevista do CPB:
   "Tô muito feliz por saber que eu bati um recorde mundial."
@@ -30,6 +31,8 @@ Também confirmado pelo post do Comitê Paralímpico Brasileiro (collab com
 |---------|---------|
 | `reels/REEL-recorde-mundial-remotion-39s_9x16.mp4` | Reel principal (Remotion): gancho "RECORDE MUNDIAL", corrida com câmera lenta, cronômetro 14.49 + pódio, frase do Yuri, torcida, agenda de 13/11 |
 | `reels/STORY-recorde-mundial-remotion-15s_9x16.mp4` | Corte de 15s para Story |
+| `reels/REEL-temporada-ate-o-recorde-mundial-44s_9x16.mp4` | Narrativa da temporada: capa → Meeting SP (400m 1:04.37, rec. BR) → Circuito Internacional (400m 1:02.83, rec. BR) → Cali (100m 14.79, 1º) → corrida → 14.49 vs 14.61 → matéria do CPB → frase do Yuri → pódio → família |
+| `posters/capa-reel-temporada-recordista-mundial_9x16.png` | Capa do reel da temporada (frame 0) |
 | `reels/REEL-medalha-v1-remotion-44s_9x16.mp4` | v1, feita antes da confirmação do recorde ("com medalha no peito"). Superada pela de cima |
 | `reels/REEL-record-14.49.mp4` | Reel de outra sessão (pipeline anterior) |
 | `posters/pre-prova-100m-*.png` | Posters pré-prova do dia 12/11 (largada 15h45): cronômetro, raia, story |
