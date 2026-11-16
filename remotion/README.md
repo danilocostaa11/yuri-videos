@@ -25,6 +25,12 @@ npm run render:story    # out/story.mp4
 Em máquina sem o Chrome Headless Shell do Remotion, passe
 `--browser-executable=/caminho/do/chrome`.
 
+## Render em 4K
+
+`npx remotion render src/index.ts Temporada out/4k.mp4 --scale=2 --crf=15` gera 2160×3840.
+Para o Instagram, a versão 1080 sai melhor reduzida do 4K (`scale=1080:1920:flags=lanczos`) do que renderizada direto em 1080.
+`prova60.mp4` em 4K: `preparar_midia.sh` gera 1080. Para 4K, use `scale=2160:3840` + `hqdn3d` + `unsharp` (a fonte da corrida é 464×832).
+
 ## Mídia em `public/`
 
 Tudo tratado para 1080×1920. Fotos e áudios são versionados aqui. Os `.mp4` são gerados por `preparar_midia.sh`:
