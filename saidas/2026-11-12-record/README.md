@@ -1,0 +1,37 @@
+# 12/11/2026 — 100m T72 · Recorde Mundial (14.49)
+
+Campeonato Brasileiro Loterias Caixa · Estádio do Ibirapuera · São Paulo
+
+## fonte_dados
+
+**RESULTADO OFICIAL**: app "Resultados Oficiais", prova 100 Masculino T72,
+resultado de 12/11/2026 15:45, hora de confirmação 12/11/2026 16:11
+(print salvo em `midia/2026-11-12-record-mundial/fotos/resultado-oficial-app-print.jpg`):
+
+| Pos | Tempo | Atleta |
+|-----|-------|--------|
+| 1º | 00:14.49 | YURI COSTA · T72 (19 anos) · **Recorde Mundial** |
+| 2º | 00:15.27 | FELIPE COSTA · T72 |
+| 3º | 00:15.55 | JOÃO CUNHA · T72 |
+| 4º | 00:15.71 | ANDRE CRUZ · T72 |
+
+Também confirmado pelo post do Comitê Paralímpico Brasileiro (collab com
+@yuri_caball): "O RECORDE MUNDIAL É DO BRASIL!".
+
+- Classe: **T72** (resultado oficial). Algumas notas antigas citam "T71": vale o T72.
+- Frase usada nas cartelas, dita pelo Yuri na entrevista do CPB:
+  "Tô muito feliz por saber que eu bati um recorde mundial."
+- O "14.44" que aparece no placar de pista ao fim do vídeo da corrida **não** é
+  o tempo oficial: o vídeo foi cortado antes dele.
+
+## Peças
+
+| Arquivo | O que é |
+|---------|---------|
+| `reels/REEL-recorde-mundial-remotion-39s_9x16.mp4` | Reel principal (Remotion): gancho "RECORDE MUNDIAL", corrida com câmera lenta, cronômetro 14.49 + pódio, frase do Yuri, torcida, agenda de 13/11 |
+| `reels/STORY-recorde-mundial-remotion-15s_9x16.mp4` | Corte de 15s para Story |
+| `reels/REEL-medalha-v1-remotion-44s_9x16.mp4` | v1, feita antes da confirmação do recorde ("com medalha no peito"). Superada pela de cima |
+| `reels/REEL-record-14.49.mp4` | Reel de outra sessão (pipeline anterior) |
+| `posters/pre-prova-100m-*.png` | Posters pré-prova do dia 12/11 (largada 15h45): cronômetro, raia, story |
+
+Fonte do código: `remotion/`.

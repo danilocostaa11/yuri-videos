@@ -1,0 +1,20 @@
+{
+  "name": "yuri-remotion",
+  "version": "1.0.0",
+  "description": "Vídeos animados do Yuri Costa em Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:reel": "remotion render src/index.ts RecordeReel out/reel.mp4 --codec=h264 --crf=18",
+    "render:story": "remotion render src/index.ts RecordeStory out/story.mp4 --codec=h264 --crf=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.538",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.538"
+  },
+  "private": true
+}
