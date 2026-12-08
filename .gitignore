@@ -40,6 +40,18 @@ midia/2026-08-13-loterias-caixa-internacional/IMG_6074.MOV
 midia/2026-08-13-loterias-caixa-internacional/IMG_6075.MOV
 midia/2026-08-13-loterias-caixa-internacional/ScreenRecording_*
 midia/2026-cali-despedida/joca.MOV
+midia/2026-11-12-loterias-caixa/Grava*Tela 2026-11-13*.mov
+midia/2026-11-12-loterias-caixa/ScreenRecording_11-12-2026 15-39-45_1.mp4
+midia/2026-11-13/IMG_8377.MOV
+midia/2026-11-13/IMG_8380.MOV
+midia/2026-11-13/IMG_8423.MOV
+midia/2026-11-13/IMG_8423 - c*pia.MOV
+midia/2026-11-13/IMG_8424.MOV
+# Cartas para Cali: versões > 90 MB; a cópia leve é o *_720p_preview.mp4
+saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_*
+!saidas/2026-cali-despedida/reels/REEL_cartas_para_cali_FINAL_33_DEPOIMENTOS_720p_preview.mp4
+# render parcial do ffmpeg
+*.part.mp4
 
 # Foto original de câmera/iPhone — converter para .jpg e versionar o .jpg
 *.heic
@@ -52,8 +64,8 @@ midia/2026-cali-despedida/joca.MOV
 frames/
 clips/
 gif/
-poster/out/
-poster/cutouts/
+arquivo/2026-06-pacote-junho/poster/out/
+arquivo/2026-06-pacote-junho/poster/cutouts/
 
 # Peças superadas, guardadas para comparação visual
 **/_superado-*/

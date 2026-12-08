@@ -34,8 +34,9 @@ calendario/     PLANO.md (cadência) e publicados.csv (log)
 assets/fonts/   yuri_bold.ttf = Arial Bold, yuri_reg.ttf = Arial
 ```
 
-Na raiz ainda existem `carrossel/ clips/ frames/ gif/ poster/ reels/` — é o
-pacote da prova de **junho/2026**, na convenção antiga, antes do toolkit.
+O pacote da prova de **junho/2026** (`carrossel/ poster/`, overlays e scripts
+`_make_*`) foi para `arquivo/2026-06-pacote-junho/`; `clips/ frames/ gif/ reels/`
+ficaram só no disco. É a convenção antiga, de antes do toolkit.
 Não é modelo a seguir; serve de arquivo.
 
 ## Vídeos animados (Remotion)
@@ -70,7 +71,7 @@ Para reels com tipografia animada há um projeto Remotion em `remotion/`, com
 - **Brush Script tem descendentes longos**: deixar ~42px antes de desenhar um
   filete abaixo, ou a linha corta o rabo das letras.
 - **Sem remoção de fundo local** nesta máquina (sem rembg/torch/onnxruntime).
-  O recorte antigo (`poster/cutouts/yuri_solo.png`) veio da inference.sh e é de
+  O recorte antigo (`arquivo/2026-06-pacote-junho/poster/cutouts/yuri_solo.png`, só no disco) veio da inference.sh e é de
   junho/2026, com uniforme diferente. Por isso os pôsteres novos são
   foto full-bleed, que dispensa recorte.
 

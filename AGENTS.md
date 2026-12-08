@@ -67,7 +67,7 @@ calendario/     PLANO.md + publicados.csv
 assets/fonts/   fontes vendorizadas
 ```
 
-`carrossel/ clips/ frames/ gif/ poster/ reels/` na raiz são o pacote de
+`arquivo/2026-06-pacote-junho/` (e `clips/ frames/ gif/ reels/`, só no disco) são o pacote de
 **junho/2026**, anterior ao toolkit. Arquivo histórico, não é modelo.
 
 ## Versionamento

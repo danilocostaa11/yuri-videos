@@ -3,7 +3,7 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-_FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "fonts")
+_FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "fonts")
 
 W, H = 1080, 1920
 BOLD = os.path.join(_FONTS, "yuri_bold.ttf")
