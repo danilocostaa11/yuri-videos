@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-10-05T13:42:44.911Z",
+  "sessionId": "sess_c72c8c38-b13b-45d2-acfa-fbd3efffab6f",
+  "event": "PostToolUse",
+  "toolName": "Write",
+  "file": "/Users/danilo/WorkSpace/Yuri-videos/_work/2026-10-05-ajustes-reels/briefing.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 10,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

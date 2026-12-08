@@ -1,0 +1,19 @@
+{
+  "time_base": "1/2400",
+  "packet_count": 3143,
+  "avg_frame_rate": "2514400/20963",
+  "empirical_fps": 119.94464680526174,
+  "delta_ticks": {
+    "20": 3097,
+    "21": 37,
+    "19": 8
+  },
+  "pts_first_13s": 31214,
+  "pts_last_before_15_05s": 36117,
+  "count_13_to_15_05": 246,
+  "segment_delta_ticks": {
+    "20": 236,
+    "21": 6,
+    "19": 3
+  }
+}

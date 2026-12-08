@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1796742333260-281648",
+    "comando": "python3 /private/tmp/claude-502/s/080662784003/scratchpad/compacta.py /private/tmp/claude-502/s/080662784003/scratchpad/grandes.txt",
+    "assinatura": "python3 /private/tmp/claude-502/s/080662784003/scratchpad/compacta.py /private/t",
+    "log": null,
+    "cwd": "/Users/danilo/WorkSpace/Yuri-videos/.claude/worktrees/adoring-chatterjee-6c817b",
+    "inicio": 1796742333260,
+    "fim": 1796742787046,
+    "situacao": "ok",
+    "ultimaLinha": ""
+  }
+]
