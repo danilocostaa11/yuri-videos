@@ -57,7 +57,8 @@ novo, abra o perfil e confira. Lista viva em `estrategia/HANDLES.md`.
 ## Para saber mais
 
 - Posicionamento e território do perfil: `estrategia/02-POSICIONAMENTO.md`
-- Bio, nome de exibição e ganchos: `estrategia/03-BIO-E-COPY.md`
+- Bio, nome de exibição e ganchos: `estrategia/03-BIO-E-COPY.md` (a bio vigente, de 09/12/2026, está no topo)
+- Prêmio: **Atleta Revelação 2026**, "Melhores do Ano" do CPB (fonte: post do @brasilparalimpico, print em `midia/2026-12-premio-atleta-revelacao/`). O CPB o chama de "Yuri Cabral" no post
 - Patrocínio e cotas: `estrategia/04-PATROCINIO.md`
 - Mídia kit de uma página: `estrategia/midia-kit/`
 - Plano de 90 dias (decisões travadas): `estrategia/PLANO-90-DIAS.md`

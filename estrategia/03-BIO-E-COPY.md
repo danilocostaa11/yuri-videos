@@ -1,4 +1,34 @@
-# Bio e copy de perfil — @yuri_caball
+# Bio e copy de perfil — @yuri_costa_t72
+
+## ✅ Bio vigente (09/12/2026) — é esta que vai no perfil
+
+```
+Atleta Revelação 2026 (CPB)
+Recorde mundial 100m T72 · 14.49
+Recorde das Américas 400m · 1:02.69
+Petra · Sub20 · JR-SP · Parcerias: DM
+```
+
+**134 / 150 caracteres** (medido com `len()`, contando as 3 quebras de linha).
+
+| Linha | Fonte |
+|---|---|
+| Atleta Revelação 2026 (CPB) | post do @brasilparalimpico, "Melhores do Ano" — print em `midia/2026-12-premio-atleta-revelacao/` |
+| Recorde mundial 100m T72 · 14.49 | resultado oficial de 12/11/2026 + o mesmo post do CPB ("recorde mundial na PETRA, nos 100m da classe T72") |
+| Recorde das Américas 400m · 1:02.69 | resultado oficial de 13/11/2026 |
+| Petra · Sub20 · JR-SP | dados fixos do atleta; "Petra" é o nome oficial da modalidade |
+
+Substitui a bio antiga, que trazia "400m 1:02.51" como recorde brasileiro (errado:
+o 1:02.51 de Cali não tem resultado oficial, e o recorde brasileiro homologado é
+1:02.83). O 14.37 ficou de fora de propósito: não colocar 14.37 e 14.49 juntos
+enquanto a pendência 1 de `00-COMECE-AQUI/09-PENDENCIAS.md` estiver aberta.
+
+As variações abaixo são de 10/08/2026, anteriores ao recorde mundial e ao prêmio.
+Servem de histórico do raciocínio, não de texto para copiar.
+
+---
+
+# Histórico: bio e copy de perfil — @yuri_caball (10/08/2026)
 
 Base factual: `00-BRIEFING.md`. Leitura: `01-DIAGNOSTICO.md`.
 Regras de escrita: `calendario/LEGENDAS.md`.

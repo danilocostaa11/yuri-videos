@@ -46,6 +46,7 @@ ainda não podem ser publicados como estão.
 | 13/11 | Campeonato Brasileiro, 2º dia | 400m **1:02.69**, ouro, "recorde das Américas" no resultado oficial · arremesso de peso F33 **8.06**, bronze | `midia/2026-11-13/`, `midia/2026-11-13-loterias-caixa/` | `saidas/2026-11-13-provas/` |
 | 14 e 15/11 | Novas narrativas e a série "Até aqui" | — | `midia/ate-aqui-arquivo/` | `_work/2026-11-14-novas-narrativas/` |
 | 17/11 a 01/12 | Série "Até aqui" no calendário | — | — | roteiros em `_work/2026-11-14-novas-narrativas/ate-aqui/` |
+| dez/2026 | **Atleta Revelação 2026** no "Melhores do Ano" do CPB (post do @brasilparalimpico visto em 09/12) | — | `midia/2026-12-premio-atleta-revelacao/` | — |
 | 03 a 17/12 | Reels R1 a R7 no calendário (ter, qui e sáb) | — | — | roteiros e legendas em `_work/2026-11-14-novas-narrativas/` |
 
 ## Resumo da temporada 2026 nos 100m T72
