@@ -57,5 +57,6 @@ Pelo GitHub: botão **Code → Download ZIP** baixa tudo. Para quem usa Git:
 
 Alguns vídeos originais passam de 90 MB e não cabem no GitHub. Nesses casos o
 repositório tem uma cópia mais leve ao lado (sufixo `_1080p` ou
-`_720p_preview`), e o original fica com o Danilo. A lista está em
+`_720p_preview`), e o original está na pasta do Google Drive que o Danilo compartilha com
+você ("Yuri Costa - videos para o Drive"). A lista está em
 [06-VIDEOS.md](06-VIDEOS.md).

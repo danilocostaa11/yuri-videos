@@ -26,6 +26,26 @@ use o VLC ou o QuickTime atualizado.
 Os vídeos do projeto antigo de junho/2026 (`clips/`, `frames/`, `gif/`,
 `reels/`) ficaram só no computador do Danilo; não estão no GitHub.
 
+## Pasta no Google Drive: tudo em qualidade máxima
+
+Os vídeos que não estão no GitHub (os originais 4K, os de junho/2026, os
+depoimentos e os reels prontos de agosto a novembro) estão no Google Drive do
+Danilo, na pasta **"Yuri Costa - videos para o Drive"**, que ele compartilha com você.
+São 70 vídeos, um por arquivo, cada um na maior resolução que existe:
+
+| Pasta no Drive | O que tem |
+|---|---|
+| 01 - 2026-06 prova de junho | clipes 16:9 e reels 9:16 do projeto de junho |
+| 02 - 2026-08-07 Meeting SP | bruto 4K (só imagem de ação, não mostra a prova) e reel do recorde brasileiro |
+| 03 - 2026-08-13 Loterias Caixa Internacional | 3 brutos 4K, 3 gravações de tela, reel dos dois ouros |
+| 04 - 2026-10 reels de outubro | 6 reels prontos |
+| 05 - Cali despedida (cartas para Cali) | depoimentos, vídeo do Joca 4K, vinhetas e o reel final 4K com 33 depoimentos |
+| 06 - 2026-11-12 Loterias Caixa (recorde mundial) | vídeos e gravações de tela em tamanho original |
+| 07 - 2026-11-13 Loterias Caixa | brutos 4K (`IMG_8423.MOV` é o original do arremesso de peso), gravação de tela, reel da medalha |
+
+Versões antigas e cópias de trabalho não foram para o Drive. Se faltar algo,
+peça ao Danilo.
+
 ## Vídeos grandes demais para o GitHub
 
 O GitHub não aceita arquivo acima de 100 MB. Para estes, o repositório tem uma
